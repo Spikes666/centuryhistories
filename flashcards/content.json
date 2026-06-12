@@ -2248,6 +2248,31 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=35.9,104.2&zoom=4&size=280x180&markers=35.9,104.2,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=82.2,13.899999999999999,126.2,57.9&layer=mapnik&marker=35.9,104.2",
           "map_label": "China"
+        },
+        {
+          "fact": "Suleiman the Magnificent (r. 1520–1566 CE) expanded the Ottoman Empire to its greatest extent, conquering Hungary, besieging Vienna twice, and controlling vast territories from the Balkans to the Persian Gulf — making the Ottomans the dominant power threatening Christian Europe.",
+          "map_label": "Vienna, Austria",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=14.899999999999999,46.7,17.9,49.7&layer=mapnik&marker=48.2,16.4"
+        },
+        {
+          "fact": "The printing press, invented around 1440 CE, became the catalyst for the Protestant Reformation's spread — Luther's writings were mass-produced and distributed across Europe within months, allowing ideas to spread faster than ever before in human history.",
+          "map_label": "The Mediterranean & Ancient World",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15,25,55,55&layer=mapnik"
+        },
+        {
+          "fact": "The Council of Trent (1545–1563 CE) was the Catholic Church's response to Protestant challenges, clarifying Catholic doctrine, rejecting Protestant theology, and launching the Counter-Reformation that would define Catholic identity for centuries.",
+          "map_label": "Trent, Italy",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=9.6,44.6,12.6,47.6&layer=mapnik&marker=46.1,11.1"
+        },
+        {
+          "fact": "Spanish conquistadors discovered vast silver deposits at Potosí (1545 CE), creating a mountain of wealth that funded Spanish dominance for over a century while simultaneously causing massive inflation across Europe as silver flooded global markets.",
+          "map_label": "The Mediterranean & Ancient World",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15,25,55,55&layer=mapnik"
+        },
+        {
+          "fact": "John Calvin's Geneva (1541–1564 CE) became a 'Protestant Rome' — his systematic theology and strict moral governance created a model of Reformed Christianity that spread to France, Scotland, the Netherlands, and eventually Puritan New England.",
+          "map_label": "France",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-9.8,34.2,14.2,58.2&layer=mapnik&marker=46.2,2.2"
         }
       ]
     },
