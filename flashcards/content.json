@@ -2273,6 +2273,31 @@
           "fact": "John Calvin's Geneva (1541–1564 CE) became a 'Protestant Rome' — his systematic theology and strict moral governance created a model of Reformed Christianity that spread to France, Scotland, the Netherlands, and eventually Puritan New England.",
           "map_label": "France",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-9.8,34.2,14.2,58.2&layer=mapnik&marker=46.2,2.2"
+        },
+        {
+          "fact": "Suleiman the Magnificent (r. 1520–1566 CE) expanded the Ottoman Empire to its greatest territorial extent, conquering Belgrade, Rhodes, and most of Hungary while besieging Vienna twice — making the Ottomans the dominant power in the Eastern Mediterranean and a existential threat to Christian Europe.",
+          "map_label": "Vienna, Austria",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=14.899999999999999,46.7,17.9,49.7&layer=mapnik&marker=48.2,16.4"
+        },
+        {
+          "fact": "The Council of Trent (1545–1563 CE) was the Catholic Church's comprehensive response to the Protestant Reformation, clarifying Catholic doctrine, reforming clerical abuses, and launching the Counter-Reformation that would reshape Catholicism and intensify religious conflict across Europe.",
+          "map_label": "Trent, Italy",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=9.6,44.6,12.6,47.6&layer=mapnik&marker=46.1,11.1"
+        },
+        {
+          "fact": "John Calvin's 'Institutes of the Christian Religion' (1536 CE) systematized Protestant theology with its doctrine of predestination, establishing Geneva as a 'Protestant Rome' and creating a form of Christianity that would profoundly influence the development of capitalism and democratic governance.",
+          "map_label": "The Mediterranean & Ancient World",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15,25,55,55&layer=mapnik"
+        },
+        {
+          "fact": "The printing press, invented by Gutenberg around 1440 CE, reached critical mass in the 16th century with over 200 million books produced by 1600 — democratizing knowledge, standardizing languages, and making the rapid spread of Protestant ideas possible across Europe.",
+          "map_label": "The Mediterranean & Ancient World",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15,25,55,55&layer=mapnik"
+        },
+        {
+          "fact": "The St. Bartholomew's Day Massacre (1572 CE) saw thousands of French Huguenots slaughtered in Paris and across France, demonstrating how the Protestant-Catholic divide had become a source of brutal civil warfare that would devastate European societies for generations.",
+          "map_label": "France",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-9.8,34.2,14.2,58.2&layer=mapnik&marker=46.2,2.2"
         }
       ]
     },
