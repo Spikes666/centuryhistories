@@ -508,6 +508,31 @@
           "map_label": "The Roman Empire",
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.9,12.5&zoom=4&size=280x180&markers=41.9,12.5,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-9.5,19.9,34.5,63.9&layer=mapnik&marker=41.9,12.5"
+        },
+        {
+          "fact": "Emperor Decius (249–251 CE) launched the first empire-wide systematic persecution of Christians, requiring all citizens to sacrifice to Roman gods and obtain certificates as proof — those who refused faced imprisonment, torture, or death.",
+          "map_label": "The Mediterranean & Ancient World",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15,25,55,55&layer=mapnik"
+        },
+        {
+          "fact": "Aurelian (270–275 CE) briefly restored Roman unity during the Crisis, reconquering the breakaway Gallic Empire in the west and the Palmyrene Empire in the east, earning him the title 'Restorer of the World' before his assassination.",
+          "map_label": "The Mediterranean & Ancient World",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15,25,55,55&layer=mapnik"
+        },
+        {
+          "fact": "Queen Zenobia of Palmyra (267–272 CE) carved out an independent empire stretching from Syria to Egypt, challenging Roman authority in the east until Aurelian defeated and captured her, parading her through Rome in golden chains.",
+          "map_label": "Egypt",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=18.8,14.8,42.8,38.8&layer=mapnik&marker=26.8,30.8"
+        },
+        {
+          "fact": "The Roman army became increasingly 'barbarized' during the 3rd century crisis, with Germanic tribes providing both mercenary soldiers and many of the generals who would later become emperors, fundamentally changing the empire's military character.",
+          "map_label": "The Mediterranean & Ancient World",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15,25,55,55&layer=mapnik"
+        },
+        {
+          "fact": "Christian communities developed increasingly sophisticated organizational structures during the 3rd century persecutions, with bishops, deacons, and formal hierarchies emerging to maintain unity and distribute aid during times of crisis.",
+          "map_label": "The Mediterranean & Ancient World",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15,25,55,55&layer=mapnik"
         }
       ],
       "era": "Ancient World (Pre-CE – 500 CE)"
