@@ -1,80 +1,153 @@
 #!/usr/bin/env python3
 """
-Weekly content updater — calls Claude API to generate new facts,
-adds them to content.json, and pushes to GitHub.
-"""
-import json, os, subprocess, random
-from datetime import datetime
-import urllib.request, urllib.error
+Daily content updater: asks Claude for new facts for one century, geotags
+them, appends them to flashcards/content.json, and commits + pushes.
 
-CONTENT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'flashcards/content.json')
+Usage:
+  update_content.py            # normal run (writes, commits, pushes)
+  update_content.py --dry-run  # generate and print only; no writes, no git
+
+Model is set by CENTURY_MODEL (default claude-opus-5-5). On any failure the
+script texts an alert via iMessage so a broken run can't go unnoticed.
+"""
+import json, os, subprocess, random, sys
+from datetime import datetime
+
+import anthropic
+
+REPO_DIR     = os.path.dirname(os.path.abspath(__file__))
+CONTENT_PATH = os.path.join(REPO_DIR, 'flashcards/content.json')
 API_KEY_PATH = os.path.expanduser('~/.anthropic_api_key')
+LOG_PATH     = os.path.join(REPO_DIR, 'update.log')
+MODEL        = os.environ.get('CENTURY_MODEL', 'claude-opus-5-5')
+EFFORT       = os.environ.get('CENTURY_EFFORT', 'medium')
 FACTS_TO_ADD = 5
-LOG_PATH     = os.path.expanduser('~/Code/centuryhistories/update.log')
+DRY_RUN      = '--dry-run' in sys.argv
+
+ZOOM_TO_DELTA = {2: 60, 3: 35, 4: 22, 5: 12, 6: 6, 7: 3, 8: 1.5}
+
+FACTS_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "facts": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "fact":  {"type": "string"},
+                    "place": {"type": "string"},
+                    "lat":   {"type": "number"},
+                    "lng":   {"type": "number"},
+                    "zoom":  {"type": "integer", "enum": [3, 4, 5, 6, 7, 8]},
+                },
+                "required": ["fact", "place", "lat", "lng", "zoom"],
+                "additionalProperties": False,
+            },
+        }
+    },
+    "required": ["facts"],
+    "additionalProperties": False,
+}
+
+
+class UpdateError(Exception):
+    pass
+
 
 def log(msg):
     ts = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
     line = f"[{ts}] {msg}"
     print(line)
-    with open(LOG_PATH, 'a') as f:
-        f.write(line + '\n')
+    if not DRY_RUN:
+        with open(LOG_PATH, 'a') as f:
+            f.write(line + '\n')
 
-def get_api_key():
+
+def alert(msg):
+    """Text a failure alert using the flashcard script's iMessage sender."""
+    if DRY_RUN:
+        return
+    try:
+        from daily_flashcards_imessage import send_imessage
+        send_imessage(f"⚠️ Century Histories updater failed ({datetime.now():%b %d}):\n{msg}")
+    except (Exception, SystemExit) as e:
+        log(f"(could not send alert: {e})")
+
+
+def make_client():
+    # ~/.anthropic_api_key wins if present; otherwise the SDK resolves
+    # ANTHROPIC_API_KEY or an `ant auth login` profile on its own.
     if os.path.exists(API_KEY_PATH):
         with open(API_KEY_PATH) as f:
-            return f.read().strip()
-    return os.environ.get('ANTHROPIC_API_KEY', '')
+            return anthropic.Anthropic(api_key=f.read().strip())
+    return anthropic.Anthropic()
 
-def call_claude(prompt, api_key):
-    payload = json.dumps({
-        "model": "claude-sonnet-5-5",
-        "max_tokens": 2000,
-        "messages": [{"role": "user", "content": prompt}]
-    }).encode()
 
-    req = urllib.request.Request(
-        'https://api.anthropic.com/v1/messages',
-        data=payload,
-        headers={
-            'Content-Type': 'application/json',
-            'x-api-key': api_key,
-            'anthropic-version': '2023-06-01'
-        }
-    )
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        data = json.loads(resp.read())
-        return data['content'][0]['text']
+def pick_century(data):
+    """Favour thinner centuries: random pick among the 5 with fewest facts."""
+    ranked = sorted(data['centuries'], key=lambda c: len(c['facts']))
+    return random.choice(ranked[:5])
 
-def generate_facts(century, existing_facts, api_key):
-    existing_sample = '\n'.join(f'- {f["fact"]}' for f in existing_facts[:5])
-    prompt = f"""You are a historian generating flashcard facts for an educational history app.
+
+def generate_facts(client, century):
+    existing = '\n'.join(f'- {f["fact"]}' for f in century['facts'])
+    prompt = f"""You are a historian writing flashcard facts for an educational history app.
 
 Century: {century['label']}
 Era: {century['era']}
 Summary: {century['summary']}
 
-The app draws on these sources:
+The app draws on these sources and their themes:
 - "Misquoting Jesus" by Bart Ehrman (early Christianity, textual criticism, Biblical history)
 - "The Rest is History" podcast by Tom Holland and Dominic Sandbrook (world history)
 - "Dominion" by Tom Holland (how Christianity shaped Western civilization)
 
-Here are some existing facts for this century (do NOT repeat these):
-{existing_sample}
+Every fact already in the app for this century:
+{existing}
 
-Generate exactly {FACTS_TO_ADD} new, distinct historical facts for this century.
-Each fact should be 1-3 sentences, specific, and educational.
-Draw on the same sources and themes as the existing facts.
-Focus on facts not already covered above.
+Write {FACTS_TO_ADD} new facts for this century that cover events, people or ideas
+not already listed above. Each fact is 1-3 sentences, specific (names, dates,
+places) and accurate; include approximate dates with BCE/CE as the existing facts do.
 
-Return ONLY a JSON array of strings, no other text. Example format:
-["Fact one here.", "Fact two here.", "Fact three here."]"""
+For each fact also give the single place it is most about: a short human-readable
+label (e.g. "Constantinople (modern Istanbul)"), its latitude and longitude, and a
+map zoom from 3 (continent) to 8 (city)."""
 
-    response = call_claude(prompt, api_key)
-    response = response.strip()
-    if response.startswith('```'):
-        response = response.split('\n', 1)[1]
-        response = response.rsplit('```', 1)[0]
-    return json.loads(response.strip())
+    response = client.beta.messages.create(
+        model=MODEL,
+        max_tokens=16000,
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
+        output_config={
+            "effort": EFFORT,
+            "format": {"type": "json_schema", "schema": FACTS_SCHEMA},
+        },
+        messages=[{"role": "user", "content": prompt}],
+    )
+    if response.stop_reason == "refusal":
+        cat = response.stop_details.category if response.stop_details else None
+        raise UpdateError(f"Claude declined the request (category: {cat}), request {response._request_id}")
+    if response.stop_reason == "max_tokens":
+        raise UpdateError(f"Response hit max_tokens, request {response._request_id}")
+    text = next(b.text for b in response.content if b.type == "text")
+    log(f"Model: {response.model}, tokens in/out: {response.usage.input_tokens}/{response.usage.output_tokens}")
+    return json.loads(text)["facts"]
+
+
+def map_for(item):
+    """Build map fields from the model's coordinates, falling back to keywords."""
+    lat, lng, z = item.get("lat"), item.get("lng"), item.get("zoom", 5)
+    if not (isinstance(lat, (int, float)) and isinstance(lng, (int, float))
+            and -90 <= lat <= 90 and -180 <= lng <= 180):
+        return get_region(item["fact"])
+    d = ZOOM_TO_DELTA.get(z, 12)
+    bbox = f"{lng-d},{lat-d},{lng+d},{lat+d}"
+    return {
+        "map_label": item.get("place") or "Map",
+        "map_url": f"https://staticmap.openstreetmap.de/staticmap.php?center={lat},{lng}&zoom={z}&size=280x180&markers={lat},{lng},red-pushpin",
+        "map_iframe": f"https://www.openstreetmap.org/export/embed.html?bbox={bbox}&layer=mapnik&marker={lat},{lng}",
+    }
+
 
 def get_region(fact_text):
     lower = fact_text.lower()
@@ -187,62 +260,85 @@ def get_region(fact_text):
         "map_label": "The Mediterranean & Ancient World",
         "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15,25,55,55&layer=mapnik"
     }
+
+
 def git_push(message):
-    repo = os.path.dirname(os.path.abspath(__file__))
-    subprocess.run(['git', '-C', repo, 'add', 'flashcards/content.json'], check=True)
-    subprocess.run(['git', '-C', repo, 'commit', '-m', message], check=True)
-    subprocess.run(['git', '-C', repo, 'push'], check=True)
+    subprocess.run(['git', '-C', REPO_DIR, 'add', 'flashcards/content.json'], check=True, capture_output=True, text=True)
+    subprocess.run(['git', '-C', REPO_DIR, 'commit', '-m', message], check=True, capture_output=True, text=True)
+    subprocess.run(['git', '-C', REPO_DIR, 'push'], check=True, capture_output=True, text=True)
 
-def main():
-    log("=== Content update starting ===")
 
-    api_key = get_api_key()
-    if not api_key:
-        log("ERROR: No API key found. Create ~/.anthropic_api_key or set ANTHROPIC_API_KEY")
-        return
+def norm(s):
+    return ' '.join(s.lower().split())
+
+
+def run():
+    log(f"=== Content update starting{' (dry run)' if DRY_RUN else ''} ===")
 
     with open(CONTENT_PATH) as f:
         data = json.load(f)
 
-    century = random.choice(data['centuries'])
+    century = pick_century(data)
     log(f"Updating: {century['label']} (currently {len(century['facts'])} facts)")
 
     try:
-        new_fact_texts = generate_facts(century, century['facts'], api_key)
-        log(f"Generated {len(new_fact_texts)} new facts")
-    except Exception as e:
-        log(f"ERROR generating facts: {e}")
-        return
+        items = generate_facts(make_client(), century)
+    except anthropic.AuthenticationError as e:
+        raise UpdateError(f"API key rejected (401): {e.message}")
+    except anthropic.NotFoundError as e:
+        raise UpdateError(f"Model '{MODEL}' not found, it may be retired. Set CENTURY_MODEL or edit update_content.py. API said: {e.message}")
+    except anthropic.RateLimitError as e:
+        raise UpdateError(f"Rate limited after retries: {e.message}")
+    except anthropic.APIStatusError as e:
+        raise UpdateError(f"API error {e.status_code}: {e.message}")
+    except anthropic.APIConnectionError as e:
+        raise UpdateError(f"Could not reach the API: {e}")
+    log(f"Generated {len(items)} new facts")
 
+    seen = {norm(f['fact']) for f in century['facts']}
     added = 0
-    for text in new_fact_texts:
-        if text and text not in [f['fact'] for f in century['facts']]:
-            maps = get_region(text)
-            century['facts'].append({
-                "fact": text,
-                "map_label": maps['map_label'],
-                "map_iframe": maps['map_iframe']
-            })
-            added += 1
-            log(f"  + [{maps['map_label']}] {text[:70]}...")
+    for item in items:
+        text = (item.get("fact") or "").strip()
+        if not text or norm(text) in seen:
+            continue
+        seen.add(norm(text))
+        century['facts'].append({"fact": text, **map_for(item)})
+        added += 1
+        log(f"  + [{century['facts'][-1]['map_label']}] {text[:70]}...")
 
     if added == 0:
         log("No new facts added — all duplicates or empty")
         return
 
+    if DRY_RUN:
+        log("Dry run: nothing written or pushed")
+        return
+
     with open(CONTENT_PATH, 'w') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-
-    total = sum(len(c['facts']) for c in data['centuries'])
-    log(f"Saved. Total facts: {total}")
+        f.write('\n')
+    log(f"Saved. Total facts: {sum(len(c['facts']) for c in data['centuries'])}")
 
     try:
-        git_push(f"Auto: +{added} facts for {century['label']} [{datetime.now().strftime('%Y-%m-%d')}]")
-        log("Pushed to GitHub successfully")
-    except Exception as e:
-        log(f"ERROR pushing to GitHub: {e}")
+        git_push(f"Auto: +{added} facts for {century['label']} [{datetime.now():%Y-%m-%d}]")
+    except subprocess.CalledProcessError as e:
+        raise UpdateError(f"Saved facts but git {e.cmd[3]} failed: {(e.stderr or '').strip()[:300]}")
+    log("Pushed to GitHub successfully")
 
+
+def main():
+    try:
+        run()
+    except UpdateError as e:
+        log(f"ERROR: {e}")
+        alert(str(e))
+        sys.exit(1)
+    except Exception as e:
+        log(f"ERROR (unexpected): {e!r}")
+        alert(f"Unexpected error: {e!r}")
+        raise
     log("=== Done ===")
+
 
 if __name__ == '__main__':
     main()
