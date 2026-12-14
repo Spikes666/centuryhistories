@@ -7,7 +7,7 @@ Usage:
   update_content.py            # normal run (writes, commits, pushes)
   update_content.py --dry-run  # generate and print only; no writes, no git
 
-Model is set by CENTURY_MODEL (default claude-opus-5-5). On any failure the
+Model is set by CENTURY_MODEL (default claude-sonnet-5-5). On any failure the
 script texts an alert via iMessage so a broken run can't go unnoticed.
 """
 import json, os, subprocess, random, sys
@@ -19,7 +19,7 @@ REPO_DIR     = os.path.dirname(os.path.abspath(__file__))
 CONTENT_PATH = os.path.join(REPO_DIR, 'flashcards/content.json')
 API_KEY_PATH = os.path.expanduser('~/.anthropic_api_key')
 LOG_PATH     = os.path.join(REPO_DIR, 'update.log')
-MODEL        = os.environ.get('CENTURY_MODEL', 'claude-opus-5-5')
+MODEL        = os.environ.get('CENTURY_MODEL', 'claude-sonnet-5-5')
 EFFORT       = os.environ.get('CENTURY_EFFORT', 'medium')
 FACTS_TO_ADD = 5
 DRY_RUN      = '--dry-run' in sys.argv
