@@ -6,3 +6,4 @@ __pycache__/
 sms_state.json
 update.log
 update.err.log
+.venv/
