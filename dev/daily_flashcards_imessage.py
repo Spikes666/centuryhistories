@@ -34,7 +34,7 @@ def get_todays_fact(data):
         for fact in century["facts"]:
             all_facts.append({
                 "century_label": century["label"],
-                "fact": fact
+                "fact": fact["fact"] if isinstance(fact, dict) else fact
             })
 
     today_seed = int(date.today().strftime("%Y%m%d"))
