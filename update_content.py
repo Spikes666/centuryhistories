@@ -10,7 +10,7 @@ import urllib.request, urllib.error
 CONTENT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'flashcards/content.json')
 API_KEY_PATH = os.path.expanduser('~/.anthropic_api_key')
 FACTS_TO_ADD = 5
-LOG_PATH     = os.path.expanduser('~/centuryhistories/update.log')
+LOG_PATH     = os.path.expanduser('~/Code/centuryhistories/update.log')
 
 def log(msg):
     ts = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
@@ -27,7 +27,7 @@ def get_api_key():
 
 def call_claude(prompt, api_key):
     payload = json.dumps({
-        "model": "claude-sonnet-4-20250514",
+        "model": "claude-sonnet-5-5",
         "max_tokens": 2000,
         "messages": [{"role": "user", "content": prompt}]
     }).encode()
