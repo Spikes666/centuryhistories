@@ -2885,6 +2885,31 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=55.8,37.6&zoom=4&size=280x180&markers=55.8,37.6,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=15.600000000000001,33.8,59.6,77.8&layer=mapnik&marker=55.8,37.6",
           "map_label": "Russia"
+        },
+        {
+          "fact": "The Armenian Genocide (1915–1923 CE) saw the Ottoman government deport and massacre an estimated 1 to 1.5 million Armenians, mostly through death marches into the Syrian desert, mass shootings, and starvation. The Polish-Jewish lawyer Raphael Lemkin was later inspired partly by this episode to coin the word 'genocide.'",
+          "map_label": "Syria",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=32.0,29.0,44.0,41.0&layer=mapnik&marker=35.0,38.0"
+        },
+        {
+          "fact": "The Nazi regime's Holocaust (1941–1945 CE) murdered about six million Jews, along with Roma, disabled people, and others, using shooting squads, ghettos, and industrial death camps such as Auschwitz-Birkenau. The Wannsee Conference of January 1942 coordinated the bureaucratic logistics of the 'Final Solution' across occupied Europe.",
+          "map_label": "Auschwitz, Poland",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=18.5,49.3,19.9,50.7&layer=mapnik&marker=50.0,19.2"
+        },
+        {
+          "fact": "The Great Depression, triggered by the Wall Street Crash of October 1929 CE, sent unemployment above 25% in the United States and about 30% in Germany by 1932. The collapse discredited liberal democratic governments and helped the Nazi Party grow from a fringe movement into Germany's largest party.",
+          "map_label": "New York City",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-74.7,40.0,-73.3,41.400000000000006&layer=mapnik&marker=40.7,-74.0"
+        },
+        {
+          "fact": "The atomic bombings of Hiroshima (August 6, 1945 CE) and Nagasaki (August 9, 1945 CE) killed an estimated 110,000 to 210,000 people by the end of that year, and were followed by Japan's surrender. They opened the nuclear age, and the world's first nuclear weapons remain the only ones ever used in war.",
+          "map_label": "Hiroshima, Japan",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=131.8,33.699999999999996,133.2,35.1&layer=mapnik&marker=34.4,132.5"
+        },
+        {
+          "fact": "The Dead Sea Scrolls were discovered in 1947 CE, just after this era, but the early 20th century also saw the Cairo Genizah and Oxyrhynchus papyri transform biblical scholarship. Thousands of early Greek manuscript fragments uncovered in Egypt after 1897 CE gave textual critics new evidence for how the New Testament and other early Christian writings were copied and altered.",
+          "map_label": "Qumran, Dead Sea",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=34.8,31.0,36.2,32.4&layer=mapnik&marker=31.7,35.5"
         }
       ]
     },
