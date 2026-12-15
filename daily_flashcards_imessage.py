@@ -14,7 +14,21 @@ import tempfile
 from datetime import date
 
 # ── Config ───────────────────────────────────────────────────────────────────
-TO_NUMBER  = "+16156046386"
+# The recipient's phone number lives outside the repo so it never gets
+# committed: set CENTURYHISTORIES_PHONE, or put it in ~/.centuryhistories_phone
+# (one line, e.g. +15555550100).
+def load_phone():
+    number = os.environ.get("CENTURYHISTORIES_PHONE", "").strip()
+    if not number:
+        path = os.path.expanduser("~/.centuryhistories_phone")
+        try:
+            with open(path) as f:
+                number = f.read().strip()
+        except FileNotFoundError:
+            sys.exit(f"No phone number: set CENTURYHISTORIES_PHONE or create {path}")
+    return number
+
+TO_NUMBER  = load_phone()
 WEBAPP_URL = "https://spikes666.github.io/centuryhistories/"
 CONTENT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "flashcards", "content.json")
 

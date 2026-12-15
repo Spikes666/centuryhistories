@@ -3,7 +3,7 @@
 Daily SMS delivery — sends one history fact via Gmail-to-SMS gateway.
 Uses a shuffled deck approach so all facts are seen before any repeat.
 """
-import json, os, random, smtplib
+import json, os, random, smtplib, sys
 from datetime import date
 from email.mime.text import MIMEText
 
@@ -12,7 +12,22 @@ CONTENT_PATH   = os.path.join(SCRIPT_DIR, 'flashcards/content.json')
 STATE_PATH     = os.path.join(SCRIPT_DIR, 'sms_state.json')
 GMAIL_ADDRESS  = open(os.path.expanduser('~/.gmail_address')).read().strip()
 GMAIL_PASSWORD = open(os.path.expanduser('~/.gmail_app_password')).read().strip()
-TO_NUMBER      = '6156046386'
+# The recipient's phone number lives outside the repo so it never gets
+# committed: set CENTURYHISTORIES_PHONE, or put it in ~/.centuryhistories_phone
+# (one line, e.g. +15555550100).
+def load_phone():
+    number = os.environ.get("CENTURYHISTORIES_PHONE", "").strip()
+    if not number:
+        path = os.path.expanduser("~/.centuryhistories_phone")
+        try:
+            with open(path) as f:
+                number = f.read().strip()
+        except FileNotFoundError:
+            sys.exit(f"No phone number: set CENTURYHISTORIES_PHONE or create {path}")
+    return number
+
+# The SMS gateway wants the bare 10-digit number.
+TO_NUMBER      = ''.join(c for c in load_phone() if c.isdigit())[-10:]
 CARRIER_GATEWAY = 'vtext.com'
 WEBAPP_URL     = 'https://spikes666.github.io/centuryhistories/'
 
