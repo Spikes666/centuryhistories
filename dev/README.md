@@ -24,7 +24,7 @@ crontab -e
 # 0 8 * * * /usr/bin/python3 /path/to/centuryhistories/daily_flashcards_imessage.py >> /path/to/centuryhistories/log.txt 2>&1
 ```
 
-It picks a fact deterministically from today's date (same fact all day, a different one each morning) and sends it to the number hardcoded in the script (`TO_NUMBER`). No API keys or `.env` file needed — it reads directly from `flashcards/content.json`.
+It picks a fact deterministically from today's date (same fact all day, a different one each morning) and sends it to the number in `~/.centuryhistories_phone` (or the `CENTURYHISTORIES_PHONE` env var), which stays out of the repo. No API keys or `.env` file needed — it reads directly from `flashcards/content.json`.
 
 ### Alternative: Gmail-to-SMS gateway
 
