@@ -380,6 +380,36 @@
           "map_label": "The Early Christian World",
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=35.0,25.0&zoom=4&size=280x180&markers=35.0,25.0,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=3.0,13.0,47.0,57.0&layer=mapnik&marker=35.0,25.0"
+        },
+        {
+          "fact": "Montanism, a prophetic movement begun around 170 CE by Montanus and the prophetesses Priscilla and Maximilla in Phrygia, claimed that the Holy Spirit still spoke directly through new prophecy. Its ecstatic revelations alarmed bishops and helped push the church toward defining who held authority to speak for God. The movement later won over the theologian Tertullian.",
+          "map_label": "Phrygia (modern central Turkey)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=38.9,30.0&zoom=6&size=280x180&markers=38.9,30.0,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=24.0,32.9,36.0,44.9&layer=mapnik&marker=38.9,30.0"
+        },
+        {
+          "fact": "The Roman governor Pliny the Younger wrote to Emperor Trajan around 112 CE from Bithynia asking how to handle Christians. Trajan replied that they should not be hunted down, but that those who were denounced and refused to worship the Roman gods should be punished. This exchange is one of the earliest Roman records of Christian practice and set imperial policy for decades.",
+          "map_label": "Bithynia-Pontus (northern Turkey)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.0,33.0&zoom=6&size=280x180&markers=41.0,33.0,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=27.0,35.0,39.0,47.0&layer=mapnik&marker=41.0,33.0"
+        },
+        {
+          "fact": "The Roman emperor Hadrian, an ardent philhellene, built the Pantheon in Rome in its present form around 126 CE. Its unreinforced concrete dome, 43 meters across, remained the largest in the world for over 1,300 years. It still stands today and is used as a church.",
+          "map_label": "Pantheon, Rome",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.8986,12.4769&zoom=8&size=280x180&markers=41.8986,12.4769,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=10.9769,40.3986,13.9769,43.3986&layer=mapnik&marker=41.8986,12.4769"
+        },
+        {
+          "fact": "The Greek-speaking Syrian satirist Lucian of Samosata (c. 125–180 CE) mocked philosophers, gods and religious frauds in works like 'True History,' which describes a voyage to the Moon and is often called the earliest science fiction. In 'The Passing of Peregrinus' he also ridiculed Christians for their gullibility and generosity toward a charlatan.",
+          "map_label": "Samosata (modern Samsat, Turkey)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=37.5,38.5&zoom=6&size=280x180&markers=37.5,38.5,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=32.5,31.5,44.5,43.5&layer=mapnik&marker=37.5,38.5"
+        },
+        {
+          "fact": "Septimius Severus, born in Leptis Magna in North Africa, seized power in 193 CE, the 'Year of the Five Emperors,' after the murder of Commodus's successor Pertinax. He became the first emperor of African origin and founded a dynasty that ruled until 235 CE, relying heavily on the army to do so.",
+          "map_label": "Leptis Magna (modern Libya)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=32.638,14.29&zoom=5&size=280x180&markers=32.638,14.29,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=2.289999999999999,20.637999999999998,26.29,44.638&layer=mapnik&marker=32.638,14.29"
         }
       ],
       "era": "Ancient World (Pre-CE – 500 CE)"
