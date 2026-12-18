@@ -10,8 +10,8 @@ Live site: **https://spikes666.github.io/centuryhistories/**
 
 ## What's here
 
-- **The web app** — static HTML/JS, no build step. `game.html` is the main game (Subject Thread Journey + Classic minigame modes); `index.html` is a simple flashcard browser. Deployed automatically to GitHub Pages by `.github/workflows/deploy.yml`: pushes to `main` go live at the root, pushes to `dev` go live at `/dev/` as a preview.
-- **The daily nudge** — `daily_flashcards_imessage.py` sends one fact per day via iMessage (macOS only, uses `osascript` + Messages.app), scheduled with `cron`. `send_sms.py` is an alternative that works anywhere (including a Raspberry Pi) via a Gmail-to-SMS gateway instead of iMessage. See below.
+- **The web app** — static HTML/JS, no build step. `game.html` is the daily multiple-choice quiz (10 questions: which century did it happen in?); `index.html` is a simple flashcard browser. The older Journey/Classic/Retro games are retired to `archive/`. Deployed automatically to GitHub Pages by `.github/workflows/deploy.yml`: pushes to `main` go live at the root, pushes to `dev` go live at `/dev/` as a preview.
+- **The daily nudge** — `daily_flashcards_imessage.py` sends one fact per day via iMessage (macOS only, uses `osascript` + Messages.app) with a link to that day's quiz, scheduled with launchd. `send_sms.py` is an alternative that works anywhere (including a Raspberry Pi) via a Gmail-to-SMS gateway instead of iMessage. See below.
 - **Content** — `flashcards/content.json` holds every century, fact, and thematic "thread." `update_content.py` calls the Claude API weekly to generate new facts and pushes them straight to `main`.
 
 ## Running the daily iMessage script
@@ -36,4 +36,4 @@ It picks a fact deterministically from today's date (same fact all day, a differ
 
 ## Content coverage
 
-Facts cycle sequentially through 23 centuries, from the pre-CE Middle East through the modern world. Facts within a century are also organized into cross-century "threads" (e.g. Medicine & Science) that the Journey mode in `game.html` walks you through.
+Facts cycle sequentially through 23 centuries, from the pre-CE Middle East through the modern world. Facts within a century are also organized into cross-century "threads" (e.g. Medicine & Science) (used by the retired Journey game in `archive/`).
