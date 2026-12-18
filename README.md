@@ -4,7 +4,7 @@ A daily history flashcard game covering world history from pre-CE Middle East th
 
 Content drawn from **Misquoting Jesus** (Bart Ehrman), **The Rest is History** (Tom Holland & Dominic Sandbrook), and **Dominion** (Tom Holland).
 
-Live site: **https://spikes666.github.io/centuryhistories/**
+Live site: **https://centuries.nicksartino.com/** (custom domain, DNS on Cloudflare as a DNS-only CNAME to `spikes666.github.io`)
 
 ---
 

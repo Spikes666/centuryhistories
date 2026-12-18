@@ -29,7 +29,7 @@ def load_phone():
     return number
 
 TO_NUMBER  = load_phone()
-WEBAPP_URL = "https://spikes666.github.io/centuryhistories/"
+WEBAPP_URL = "https://centuries.nicksartino.com/"
 GAME_URL   = WEBAPP_URL + "game.html"
 CONTENT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "flashcards", "content.json")
 
