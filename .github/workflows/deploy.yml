@@ -21,6 +21,7 @@ jobs:
           publish_dir: ./
           exclude_assets: '.github,.claude,node_modules,archive'
           keep_files: true
+          cname: centuries.nicksartino.com
 
       - name: Deploy dev → /dev/ (preview)
         if: github.ref == 'refs/heads/dev'
