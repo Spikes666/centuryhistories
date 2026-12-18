@@ -691,6 +691,36 @@
           "map_label": "Sinai Peninsula, Egypt",
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=31.8,35.2&zoom=6&size=280x180&markers=31.8,35.2,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=30.9,25.5,36.9,31.5&layer=mapnik&marker=28.5,33.9"
+        },
+        {
+          "fact": "Diocletian's Great Persecution began in 303 CE, the last and most severe empire-wide assault on Christians, ordering churches destroyed, scriptures burned and clergy imprisoned. It lasted in the East until 311 CE, when Galerius issued an edict of toleration from his deathbed.",
+          "map_label": "Nicomedia (modern İzmit, Turkey)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=40.77,29.92&zoom=7&size=280x180&markers=40.77,29.92,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=26.92,37.77,32.92,43.77&layer=mapnik&marker=40.77,29.92"
+        },
+        {
+          "fact": "The Kingdom of Aksum, under King Ezana, adopted Christianity around 330 CE after the missionary Frumentius, a Syrian Christian from Tyre, converted the king. Aksum became one of the first states to adopt Christianity officially, and Ezana's coins soon replaced pagan symbols with the cross.",
+          "map_label": "Aksum, Ethiopia",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=14.13,38.72&zoom=6&size=280x180&markers=14.13,38.72,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=32.72,8.13,44.72,20.130000000000003&layer=mapnik&marker=14.13,38.72"
+        },
+        {
+          "fact": "Armenia became the first state to adopt Christianity as its official religion, traditionally dated to 301 CE, when Gregory the Illuminator converted King Tiridates III. It predates Constantine's conversion and Rome's own embrace of the faith.",
+          "map_label": "Vagharshapat, Armenia",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=40.16,44.29&zoom=6&size=280x180&markers=40.16,44.29,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=38.29,34.16,50.29,46.16&layer=mapnik&marker=40.16,44.29"
+        },
+        {
+          "fact": "Antony the Great (c. 251–356 CE) withdrew into the Egyptian desert and inspired the monastic movement. His life, written by Athanasius around 360 CE, spread the ideal of ascetic withdrawal, and Pachomius founded the first communal monasteries in Upper Egypt around 320 CE.",
+          "map_label": "Eastern Desert, Egypt",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=28.5,32.5&zoom=5&size=280x180&markers=28.5,32.5,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=20.5,16.5,44.5,40.5&layer=mapnik&marker=28.5,32.5"
+        },
+        {
+          "fact": "Ulfilas (c. 311–383 CE), a bishop of Gothic-Cappadocian descent, translated the Bible into Gothic, inventing a Gothic alphabet to do so. His Arian-leaning Christianity shaped the faith of many Germanic peoples, and fragments survive in the 6th-century Codex Argenteus.",
+          "map_label": "Moesia (Danube frontier, modern Bulgaria)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=43.2,25.5&zoom=5&size=280x180&markers=43.2,25.5,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=13.5,31.200000000000003,37.5,55.2&layer=mapnik&marker=43.2,25.5"
         }
       ],
       "era": "Ancient World (Pre-CE – 500 CE)"
