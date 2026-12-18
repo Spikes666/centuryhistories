@@ -30,6 +30,7 @@ def load_phone():
 
 TO_NUMBER  = load_phone()
 WEBAPP_URL = "https://spikes666.github.io/centuryhistories/"
+GAME_URL   = WEBAPP_URL + "game.html"
 CONTENT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "flashcards", "content.json")
 
 # ── Load content ──────────────────────────────────────────────────────────────
@@ -45,9 +46,10 @@ def get_todays_fact(data):
     """
     all_facts = []
     for century in data["centuries"]:
-        for fact in century["facts"]:
+        for i, fact in enumerate(century["facts"]):
             all_facts.append({
                 "century_label": century["label"],
+                "key": f"{century['id']}.{i}",
                 "fact": fact["fact"] if isinstance(fact, dict) else fact
             })
 
@@ -58,9 +60,9 @@ def get_todays_fact(data):
 # ── Format message ────────────────────────────────────────────────────────────
 def format_message(item):
     today_str = date.today().strftime("%B %d, %Y")
+    # The game puts the fact named in ?f= first, so the quiz opens on today's card.
+    game_link = GAME_URL + "?f=" + item["key"]
     lines = [
-        WEBAPP_URL,
-        "",
         "📜 HISTORY FLASHCARD — " + today_str,
         "📅 " + item["century_label"],
         "─" * 30,
@@ -69,6 +71,9 @@ def format_message(item):
         "",
         "─" * 30,
         "📚 Sources: Misquoting Jesus (Ehrman) · The Rest is History · Dominion (Tom Holland)",
+        "",
+        "🎯 Play today's quiz:",
+        game_link,
     ]
     return "\n".join(lines)
 

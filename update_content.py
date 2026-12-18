@@ -264,7 +264,7 @@ def get_region(fact_text):
 
 def git_push(message):
     subprocess.run(['git', '-C', REPO_DIR, 'add', 'flashcards/content.json'], check=True, capture_output=True, text=True)
-    subprocess.run(['git', '-C', REPO_DIR, 'commit', '-m', message], check=True, capture_output=True, text=True)
+    subprocess.run(['git', '-C', REPO_DIR, 'commit', '-m', message, '--', 'flashcards/content.json'], check=True, capture_output=True, text=True)
     subprocess.run(['git', '-C', REPO_DIR, 'push'], check=True, capture_output=True, text=True)
 
 
