@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A daily-history-facts project with two halves:
 
-1. **A static web app** (plain HTML/CSS/JS, no build step, no `package.json`) deployed to GitHub Pages via `.github/workflows/deploy.yml`. Pushes to `main` deploy to the site root; pushes to `dev` deploy to `/dev/` (a preview copy, `keep_files: true` so the two don't clobber each other).
+1. **A static web app** (plain HTML/CSS/JS, no build step, no `package.json`) deployed to GitHub Pages via `.github/workflows/deploy.yml`. Pushes to `main` deploy to the site root at **https://centuries.nicksartino.com/** (set by the workflow's `cname:`; the DNS record lives in Cloudflare and must stay DNS-only, not proxied, or GitHub can't renew its HTTPS certificate); pushes to `dev` deploy to `/dev/` (a preview copy, `keep_files: true` so the two don't clobber each other).
 2. **Python delivery/content scripts** that text one fact a day to a hardcoded phone number (macOS iMessage, or a Gmail-to-SMS gateway as an alternative that doesn't require a Mac) and a script that uses the Claude API to generate new facts daily.
 
 There is no test suite, linter, or build tooling in this repo — verification is manual (open the HTML in a browser, or run a Python script and read its printed preview/log output).
