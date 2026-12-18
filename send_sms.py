@@ -29,7 +29,7 @@ def load_phone():
 # The SMS gateway wants the bare 10-digit number.
 TO_NUMBER      = ''.join(c for c in load_phone() if c.isdigit())[-10:]
 CARRIER_GATEWAY = 'vtext.com'
-WEBAPP_URL     = 'https://spikes666.github.io/centuryhistories/game.html'
+WEBAPP_URL     = 'https://centuries.nicksartino.com/game.html'
 
 ERA_ICONS = {
     "Ancient World (Pre-CE – 500 CE)":               "🏛️",
