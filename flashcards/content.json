@@ -1161,6 +1161,36 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=24.7,46.7&zoom=5&size=280x180&markers=24.7,46.7,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15.0,0.0,55.0,70.0&layer=mapnik&marker=35.0,20.0",
           "map_label": "The Mediterranean & Ancient World"
+        },
+        {
+          "fact": "Xuanzang, a Chinese Buddhist monk, left Tang China in 629 CE and traveled for about 16 years through Central Asia and India, studying at Nalanda monastery. He returned in 645 CE with hundreds of Sanskrit texts, whose translation reshaped East Asian Buddhism and inspired the later novel Journey to the West.",
+          "map_label": "Nalanda, Bihar (India)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=25.136,85.443&zoom=6&size=280x180&markers=25.136,85.443,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=79.443,19.136,91.443,31.136&layer=mapnik&marker=25.136,85.443"
+        },
+        {
+          "fact": "The Tang dynasty was founded in 618 CE by Li Yuan (Emperor Gaozu) after the collapse of the short-lived Sui. Under his son Taizong (r. 626–649 CE) and later rulers, it became a cosmopolitan golden age of Chinese poetry, trade, and territorial expansion, with its capital Chang'an among the world's largest cities.",
+          "map_label": "Chang'an (modern Xi'an), China",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=34.3416,108.9398&zoom=6&size=280x180&markers=34.3416,108.9398,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=102.9398,28.3416,114.9398,40.3416&layer=mapnik&marker=34.3416,108.9398"
+        },
+        {
+          "fact": "The Byzantine–Sasanian War of 602–628 CE saw Persian armies under Khosrow II capture Jerusalem in 614 CE and carry off the True Cross, and later besiege Constantinople in 626 CE. The exhausting conflict left both empires drained, just before the Arab armies burst out of Arabia.",
+          "map_label": "Jerusalem",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=31.7683,35.2137&zoom=6&size=280x180&markers=31.7683,35.2137,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=29.213700000000003,25.7683,41.2137,37.768299999999996&layer=mapnik&marker=31.7683,35.2137"
+        },
+        {
+          "fact": "Songtsen Gampo (r. c. 629–650 CE) unified the Tibetan Plateau into a powerful empire and moved the capital to Lhasa. Tradition holds that his Chinese wife Princess Wencheng (arrived 641 CE) and Nepalese wife Bhrikuti helped introduce Buddhism to Tibet.",
+          "map_label": "Lhasa, Tibet",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=29.65,91.1&zoom=6&size=280x180&markers=29.65,91.1,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=85.1,23.65,97.1,35.65&layer=mapnik&marker=29.65,91.1"
+        },
+        {
+          "fact": "The Srivijaya maritime empire emerged on Sumatra by the late 7th century CE, with an inscription at Kedukan Bukit dated 683 CE. Controlling the Strait of Malacca, it became a great Buddhist trading power linking India and China, and the Chinese pilgrim Yijing studied there around 671 CE.",
+          "map_label": "Palembang, Sumatra (Indonesia)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=-2.9761,104.7754&zoom=6&size=280x180&markers=-2.9761,104.7754,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=98.7754,-8.9761,110.7754,3.0239&layer=mapnik&marker=-2.9761,104.7754"
         }
       ]
     },
