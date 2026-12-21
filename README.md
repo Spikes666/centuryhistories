@@ -32,7 +32,7 @@ It picks a fact deterministically from today's date (same fact all day, a differ
 
 ## Updating content
 
-`update_content.py` picks a random century, asks the Claude API for 5 new non-duplicate facts, geotags them, and commits + pushes the result to `flashcards/content.json` on `main`. It reads the API key from `~/.anthropic_api_key` or `$ANTHROPIC_API_KEY`. Run it manually or on its own schedule (e.g. weekly via cron) wherever you have git push access to this repo.
+`update_content.py` picks a random century, asks the Claude API for 5 new non-duplicate facts, geotags them, and commits + pushes the result to `flashcards/content.json` on `main`, whatever branch is checked out locally, so new facts go live right away. It reads the API key from `~/.anthropic_api_key` or `$ANTHROPIC_API_KEY`. Run it manually or on its own schedule (e.g. weekly via cron) wherever you have git push access to this repo.
 
 ## Content coverage
 
