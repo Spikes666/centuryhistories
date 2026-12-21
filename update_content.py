@@ -3,8 +3,13 @@
 Daily content updater: asks Claude for new facts for one century, geotags
 them, appends them to flashcards/content.json, and commits + pushes.
 
+New facts always go to main (the live site), whatever branch the local
+checkout is on: the script reads content.json from origin/main, builds the
+commit on top of it with git plumbing (no checkout switch), pushes it to main,
+then brings the local branch up to date (see sync_local_branch).
+
 Usage:
-  update_content.py            # normal run (writes, commits, pushes)
+  update_content.py            # normal run (writes, commits, pushes to main)
   update_content.py --dry-run  # generate and print only; no writes, no git
 
 Model is set by CENTURY_MODEL (default claude-sonnet-5-5). On any failure the
@@ -17,13 +22,14 @@ for the network, skips the run if today's update already happened, and texts
 an alert for a network failure only once updates have been failing for
 ALERT_AFTER_DAYS days (other failures alert immediately).
 """
-import json, os, socket, subprocess, random, sys, time
+import json, os, socket, subprocess, random, sys, tempfile, time
 from datetime import date, datetime, timedelta
 
 import anthropic
 
 REPO_DIR     = os.path.dirname(os.path.abspath(__file__))
-CONTENT_PATH = os.path.join(REPO_DIR, 'flashcards/content.json')
+CONTENT_FILE = 'flashcards/content.json'
+TARGET       = 'main'   # branch new facts are pushed to
 API_KEY_PATH = os.path.expanduser('~/.anthropic_api_key')
 LOG_PATH     = os.path.join(REPO_DIR, 'update.log')
 MODEL        = os.environ.get('CENTURY_MODEL', 'claude-sonnet-5-5')
@@ -315,10 +321,50 @@ def get_region(fact_text):
     }
 
 
-def git_push(message):
-    subprocess.run(['git', '-C', REPO_DIR, 'add', 'flashcards/content.json'], check=True, capture_output=True, text=True)
-    subprocess.run(['git', '-C', REPO_DIR, 'commit', '-m', message, '--', 'flashcards/content.json'], check=True, capture_output=True, text=True)
-    subprocess.run(['git', '-C', REPO_DIR, 'push'], check=True, capture_output=True, text=True)
+def git(*args, env=None, stdin=None):
+    return subprocess.run(['git', '-C', REPO_DIR, *args], check=True, capture_output=True,
+                          encoding='utf-8', env=env, input=stdin).stdout.strip()
+
+
+def fetch_target():
+    """Fetch main; return (commit sha, parsed content.json at that commit)."""
+    git('fetch', '-q', 'origin', TARGET)
+    base = git('rev-parse', f'origin/{TARGET}')
+    return base, json.loads(git('show', f'{base}:{CONTENT_FILE}'))
+
+
+def commit_and_push(base, new_json, message):
+    """Commit new_json as content.json on top of base and push it to main,
+    using a throwaway index so the working tree and current branch are untouched."""
+    blob = git('hash-object', '-w', '--stdin', stdin=new_json)
+    with tempfile.TemporaryDirectory() as tmp:
+        env = {**os.environ, 'GIT_INDEX_FILE': os.path.join(tmp, 'index')}
+        git('read-tree', base, env=env)
+        git('update-index', '--cacheinfo', f'100644,{blob},{CONTENT_FILE}', env=env)
+        tree = git('write-tree', env=env)
+    commit = git('commit-tree', tree, '-p', base, '-m', message)
+    git('push', '-q', 'origin', f'{commit}:refs/heads/{TARGET}')
+    return commit
+
+
+def sync_local_branch(commit):
+    """Bring the local checkout up to the new main commit, so the daily texter
+    (which reads the local file) sees the new facts. Fast-forward when the
+    branch has nothing of its own, and push it so dev's /dev/ preview stays
+    current; otherwise merge locally only, so unmerged work never gets pushed."""
+    branch = git('rev-parse', '--abbrev-ref', 'HEAD')
+    try:
+        if subprocess.run(['git', '-C', REPO_DIR, 'merge-base', '--is-ancestor', 'HEAD', commit]).returncode == 0:
+            git('merge', '-q', '--ff-only', commit)
+            if branch not in ('HEAD', TARGET):
+                git('push', '-q', 'origin', f'HEAD:refs/heads/{branch}')
+            log(f"Local {branch} fast-forwarded to {TARGET}")
+        else:
+            git('merge', '-q', '--no-edit', '-m', f'Merge new facts from {TARGET}', commit)
+            log(f"Merged new facts into local {branch} (it has unmerged work; not pushed)")
+    except subprocess.CalledProcessError as e:
+        subprocess.run(['git', '-C', REPO_DIR, 'merge', '--abort'], capture_output=True)
+        log(f"WARNING: facts are on {TARGET}, but local {branch} wasn't updated: {(e.stderr or '').strip()[:200]}")
 
 
 def norm(s):
@@ -329,8 +375,10 @@ def run():
     log(f"=== Content update starting{' (dry run)' if DRY_RUN else ''} ===")
     wait_for_network()
 
-    with open(CONTENT_PATH) as f:
-        data = json.load(f)
+    try:
+        base, data = fetch_target()
+    except subprocess.CalledProcessError as e:
+        raise NetworkError(f"git fetch of {TARGET} failed: {(e.stderr or '').strip()[:300]}")
 
     century = pick_century(data)
     log(f"Updating: {century['label']} (currently {len(century['facts'])} facts)")
@@ -368,16 +416,14 @@ def run():
         log("Dry run: nothing written or pushed")
         return
 
-    with open(CONTENT_PATH, 'w') as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-        f.write('\n')
-    log(f"Saved. Total facts: {sum(len(c['facts']) for c in data['centuries'])}")
-
+    new_json = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
+    total = sum(len(c['facts']) for c in data['centuries'])
     try:
-        git_push(f"Auto: +{added} facts for {century['label']} [{datetime.now():%Y-%m-%d}]")
+        commit = commit_and_push(base, new_json, f"Auto: +{added} facts for {century['label']} [{datetime.now():%Y-%m-%d}]")
     except subprocess.CalledProcessError as e:
-        raise UpdateError(f"Saved facts but git {e.cmd[3]} failed: {(e.stderr or '').strip()[:300]}")
-    log("Pushed to GitHub successfully")
+        raise UpdateError(f"Generated facts but git {e.cmd[3]} failed, nothing pushed: {(e.stderr or '').strip()[:300]}")
+    log(f"Pushed to GitHub successfully: {TARGET} @ {commit[:7]}, total facts {total}")
+    sync_local_branch(commit)
 
 
 def main():
