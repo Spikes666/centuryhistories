@@ -1472,6 +1472,36 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.0,29.0&zoom=7&size=280x180&markers=41.0,29.0,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15.7,28.4,8.3,52.4&layer=mapnik&marker=40.4,-3.7",
           "map_label": "Spain"
+        },
+        {
+          "fact": "On Christmas Day 800 CE, Pope Leo III crowned Charlemagne 'Emperor of the Romans' in St. Peter's Basilica, reviving a Western imperial title after more than three centuries. The coronation angered Byzantium, which saw itself as the sole Roman Empire, and set a precedent for papal involvement in crowning emperors.",
+          "map_label": "St. Peter's Basilica, Rome",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.9022,12.4539&zoom=7&size=280x180&markers=41.9022,12.4539,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=9.4539,38.9022,15.4539,44.9022&layer=mapnik&marker=41.9022,12.4539"
+        },
+        {
+          "fact": "The Vikings sacked the monastery of Lindisfarne off Northumbria's coast on 8 June 793 CE, and raids on Britain, Ireland and Francia intensified through the 9th century. In 845 CE a Viking fleet under Ragnar sailed up the Seine and plundered Paris, receiving 7,000 pounds of silver to withdraw.",
+          "map_label": "Paris, France",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=48.8566,2.3522&zoom=6&size=280x180&markers=48.8566,2.3522,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-3.6478,42.8566,8.3522,54.8566&layer=mapnik&marker=48.8566,2.3522"
+        },
+        {
+          "fact": "The Book of Kells, a lavishly illuminated Gospel manuscript, was likely created around 800 CE by monks of the Columban community, probably at Iona and later at Kells in Ireland. Its intricate Insular art shows how Irish monasteries preserved and beautified Christian texts during the Viking age.",
+          "map_label": "Kells, County Meath, Ireland",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=53.7261,-6.8786&zoom=7&size=280x180&markers=53.7261,-6.8786,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-9.878599999999999,50.7261,-3.8785999999999996,56.7261&layer=mapnik&marker=53.7261,-6.8786"
+        },
+        {
+          "fact": "Caliph al-Ma'mun (r. 813–833 CE) founded or greatly expanded the House of Wisdom in Baghdad, where scholars translated Greek, Persian and Indian works into Arabic. This translation movement preserved much of Aristotle, Galen and Euclid and fueled Islamic science.",
+          "map_label": "Baghdad, Iraq",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=33.3152,44.3661&zoom=7&size=280x180&markers=33.3152,44.3661,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=41.3661,30.315199999999997,47.3661,36.3152&layer=mapnik&marker=33.3152,44.3661"
+        },
+        {
+          "fact": "The Byzantine Empress Theodora ended the second period of Iconoclasm in 843 CE, restoring the veneration of icons in the Eastern church. The event is still celebrated by Orthodox Christians as the 'Triumph of Orthodoxy' on the first Sunday of Lent.",
+          "map_label": "Constantinople (modern Istanbul)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.0082,28.9784&zoom=7&size=280x180&markers=41.0082,28.9784,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=25.9784,38.0082,31.9784,44.0082&layer=mapnik&marker=41.0082,28.9784"
         }
       ]
     },
