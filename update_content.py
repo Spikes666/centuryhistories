@@ -9,9 +9,16 @@ Usage:
 
 Model is set by CENTURY_MODEL (default claude-sonnet-5-5). On any failure the
 script texts an alert via iMessage so a broken run can't go unnoticed.
+
+launchd runs it several times a day (see the plist). The Mac is usually asleep
+at the first slot, so launchd fires it during a brief maintenance wake, often
+before Wi-Fi is back. So the script holds the Mac awake while it runs, waits
+for the network, skips the run if today's update already happened, and texts
+an alert for a network failure only once updates have been failing for
+ALERT_AFTER_DAYS days (other failures alert immediately).
 """
-import json, os, subprocess, random, sys
-from datetime import datetime
+import json, os, socket, subprocess, random, sys, time
+from datetime import date, datetime, timedelta
 
 import anthropic
 
@@ -23,6 +30,10 @@ MODEL        = os.environ.get('CENTURY_MODEL', 'claude-sonnet-5-5')
 EFFORT       = os.environ.get('CENTURY_EFFORT', 'medium')
 FACTS_TO_ADD = 5
 DRY_RUN      = '--dry-run' in sys.argv
+API_HOST     = 'api.anthropic.com'
+NETWORK_WAIT = 600   # seconds to wait for DNS to come back after a wake
+ALERT_AFTER_DAYS = 2
+DONE_MARKERS = ('Pushed to GitHub successfully', 'No new facts added')
 
 ZOOM_TO_DELTA = {2: 60, 3: 35, 4: 22, 5: 12, 6: 6, 7: 3, 8: 1.5}
 
@@ -54,6 +65,10 @@ class UpdateError(Exception):
     pass
 
 
+class NetworkError(UpdateError):
+    """The API couldn't be reached: usually the Mac asleep or offline."""
+
+
 def log(msg):
     ts = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
     line = f"[{ts}] {msg}"
@@ -74,13 +89,51 @@ def alert(msg):
         log(f"(could not send alert: {e})")
 
 
+def keep_awake():
+    """Hold an assertion against idle sleep until this process exits."""
+    try:
+        subprocess.Popen(['caffeinate', '-i', '-s', '-w', str(os.getpid())],
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except FileNotFoundError:
+        pass  # not macOS
+
+
+def wait_for_network():
+    deadline = time.monotonic() + NETWORK_WAIT
+    waited = False
+    while True:
+        try:
+            socket.getaddrinfo(API_HOST, 443)
+            if waited:
+                log("Network is back")
+            return
+        except OSError:
+            if time.monotonic() > deadline:
+                raise NetworkError(f"No network: couldn't resolve {API_HOST} for {NETWORK_WAIT // 60} minutes")
+            if not waited:
+                log(f"Waiting for the network (up to {NETWORK_WAIT // 60} min)...")
+                waited = True
+            time.sleep(15)
+
+
+def log_dates_with(markers):
+    """Dates (YYYY-MM-DD) of log lines containing any of the markers."""
+    try:
+        with open(LOG_PATH) as f:
+            return {line[1:11] for line in f if any(m in line for m in markers)}
+    except FileNotFoundError:
+        return set()
+
+
 def make_client():
     # ~/.anthropic_api_key wins if present; otherwise the SDK resolves
     # ANTHROPIC_API_KEY or an `ant auth login` profile on its own.
     if os.path.exists(API_KEY_PATH):
         with open(API_KEY_PATH) as f:
-            return anthropic.Anthropic(api_key=f.read().strip())
-    return anthropic.Anthropic()
+            return anthropic.Anthropic(api_key=f.read().strip(), timeout=120, max_retries=4)
+    # A normal call takes ~10 s; a short timeout plus retries recovers from a
+    # connection that stalled because the Mac slept mid-request.
+    return anthropic.Anthropic(timeout=120, max_retries=4)
 
 
 def pick_century(data):
@@ -274,6 +327,7 @@ def norm(s):
 
 def run():
     log(f"=== Content update starting{' (dry run)' if DRY_RUN else ''} ===")
+    wait_for_network()
 
     with open(CONTENT_PATH) as f:
         data = json.load(f)
@@ -292,7 +346,7 @@ def run():
     except anthropic.APIStatusError as e:
         raise UpdateError(f"API error {e.status_code}: {e.message}")
     except anthropic.APIConnectionError as e:
-        raise UpdateError(f"Could not reach the API: {e}")
+        raise NetworkError(f"Could not reach the API: {e}")
     log(f"Generated {len(items)} new facts")
 
     seen = {norm(f['fact']) for f in century['facts']}
@@ -327,8 +381,20 @@ def run():
 
 
 def main():
+    if not DRY_RUN and date.today().isoformat() in log_dates_with(DONE_MARKERS):
+        return  # a run earlier today already succeeded; say nothing
+    keep_awake()
     try:
         run()
+    except NetworkError as e:
+        log(f"ERROR: {e}")
+        successes = sorted(log_dates_with(DONE_MARKERS))
+        last_ok = date.fromisoformat(successes[-1]) if successes else date.min
+        if date.today() - last_ok >= timedelta(days=ALERT_AFTER_DAYS):
+            alert(f"{e}\nNo successful update since {last_ok:%b %d}.")
+        else:
+            log("Network failure; will retry at the next scheduled run (no alert yet)")
+        sys.exit(1)
     except UpdateError as e:
         log(f"ERROR: {e}")
         alert(str(e))

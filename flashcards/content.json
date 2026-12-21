@@ -691,6 +691,36 @@
           "map_label": "Sinai Peninsula, Egypt",
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=31.8,35.2&zoom=6&size=280x180&markers=31.8,35.2,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=30.9,25.5,36.9,31.5&layer=mapnik&marker=28.5,33.9"
+        },
+        {
+          "fact": "Diocletian's Great Persecution began in 303 CE, the last and most severe empire-wide assault on Christians, ordering churches destroyed, scriptures burned and clergy imprisoned. It lasted in the East until 311 CE, when Galerius issued an edict of toleration from his deathbed.",
+          "map_label": "Nicomedia (modern İzmit, Turkey)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=40.77,29.92&zoom=7&size=280x180&markers=40.77,29.92,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=26.92,37.77,32.92,43.77&layer=mapnik&marker=40.77,29.92"
+        },
+        {
+          "fact": "The Kingdom of Aksum, under King Ezana, adopted Christianity around 330 CE after the missionary Frumentius, a Syrian Christian from Tyre, converted the king. Aksum became one of the first states to adopt Christianity officially, and Ezana's coins soon replaced pagan symbols with the cross.",
+          "map_label": "Aksum, Ethiopia",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=14.13,38.72&zoom=6&size=280x180&markers=14.13,38.72,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=32.72,8.13,44.72,20.130000000000003&layer=mapnik&marker=14.13,38.72"
+        },
+        {
+          "fact": "Armenia became the first state to adopt Christianity as its official religion, traditionally dated to 301 CE, when Gregory the Illuminator converted King Tiridates III. It predates Constantine's conversion and Rome's own embrace of the faith.",
+          "map_label": "Vagharshapat, Armenia",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=40.16,44.29&zoom=6&size=280x180&markers=40.16,44.29,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=38.29,34.16,50.29,46.16&layer=mapnik&marker=40.16,44.29"
+        },
+        {
+          "fact": "Antony the Great (c. 251–356 CE) withdrew into the Egyptian desert and inspired the monastic movement. His life, written by Athanasius around 360 CE, spread the ideal of ascetic withdrawal, and Pachomius founded the first communal monasteries in Upper Egypt around 320 CE.",
+          "map_label": "Eastern Desert, Egypt",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=28.5,32.5&zoom=5&size=280x180&markers=28.5,32.5,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=20.5,16.5,44.5,40.5&layer=mapnik&marker=28.5,32.5"
+        },
+        {
+          "fact": "Ulfilas (c. 311–383 CE), a bishop of Gothic-Cappadocian descent, translated the Bible into Gothic, inventing a Gothic alphabet to do so. His Arian-leaning Christianity shaped the faith of many Germanic peoples, and fragments survive in the 6th-century Codex Argenteus.",
+          "map_label": "Moesia (Danube frontier, modern Bulgaria)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=43.2,25.5&zoom=5&size=280x180&markers=43.2,25.5,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=13.5,31.200000000000003,37.5,55.2&layer=mapnik&marker=43.2,25.5"
         }
       ],
       "era": "Ancient World (Pre-CE – 500 CE)"
@@ -1131,6 +1161,36 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=24.7,46.7&zoom=5&size=280x180&markers=24.7,46.7,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15.0,0.0,55.0,70.0&layer=mapnik&marker=35.0,20.0",
           "map_label": "The Mediterranean & Ancient World"
+        },
+        {
+          "fact": "Xuanzang, a Chinese Buddhist monk, left Tang China in 629 CE and traveled for about 16 years through Central Asia and India, studying at Nalanda monastery. He returned in 645 CE with hundreds of Sanskrit texts, whose translation reshaped East Asian Buddhism and inspired the later novel Journey to the West.",
+          "map_label": "Nalanda, Bihar (India)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=25.136,85.443&zoom=6&size=280x180&markers=25.136,85.443,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=79.443,19.136,91.443,31.136&layer=mapnik&marker=25.136,85.443"
+        },
+        {
+          "fact": "The Tang dynasty was founded in 618 CE by Li Yuan (Emperor Gaozu) after the collapse of the short-lived Sui. Under his son Taizong (r. 626–649 CE) and later rulers, it became a cosmopolitan golden age of Chinese poetry, trade, and territorial expansion, with its capital Chang'an among the world's largest cities.",
+          "map_label": "Chang'an (modern Xi'an), China",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=34.3416,108.9398&zoom=6&size=280x180&markers=34.3416,108.9398,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=102.9398,28.3416,114.9398,40.3416&layer=mapnik&marker=34.3416,108.9398"
+        },
+        {
+          "fact": "The Byzantine–Sasanian War of 602–628 CE saw Persian armies under Khosrow II capture Jerusalem in 614 CE and carry off the True Cross, and later besiege Constantinople in 626 CE. The exhausting conflict left both empires drained, just before the Arab armies burst out of Arabia.",
+          "map_label": "Jerusalem",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=31.7683,35.2137&zoom=6&size=280x180&markers=31.7683,35.2137,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=29.213700000000003,25.7683,41.2137,37.768299999999996&layer=mapnik&marker=31.7683,35.2137"
+        },
+        {
+          "fact": "Songtsen Gampo (r. c. 629–650 CE) unified the Tibetan Plateau into a powerful empire and moved the capital to Lhasa. Tradition holds that his Chinese wife Princess Wencheng (arrived 641 CE) and Nepalese wife Bhrikuti helped introduce Buddhism to Tibet.",
+          "map_label": "Lhasa, Tibet",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=29.65,91.1&zoom=6&size=280x180&markers=29.65,91.1,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=85.1,23.65,97.1,35.65&layer=mapnik&marker=29.65,91.1"
+        },
+        {
+          "fact": "The Srivijaya maritime empire emerged on Sumatra by the late 7th century CE, with an inscription at Kedukan Bukit dated 683 CE. Controlling the Strait of Malacca, it became a great Buddhist trading power linking India and China, and the Chinese pilgrim Yijing studied there around 671 CE.",
+          "map_label": "Palembang, Sumatra (Indonesia)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=-2.9761,104.7754&zoom=6&size=280x180&markers=-2.9761,104.7754,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=98.7754,-8.9761,110.7754,3.0239&layer=mapnik&marker=-2.9761,104.7754"
         }
       ]
     },
@@ -1412,6 +1472,36 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.0,29.0&zoom=7&size=280x180&markers=41.0,29.0,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15.7,28.4,8.3,52.4&layer=mapnik&marker=40.4,-3.7",
           "map_label": "Spain"
+        },
+        {
+          "fact": "On Christmas Day 800 CE, Pope Leo III crowned Charlemagne 'Emperor of the Romans' in St. Peter's Basilica, reviving a Western imperial title after more than three centuries. The coronation angered Byzantium, which saw itself as the sole Roman Empire, and set a precedent for papal involvement in crowning emperors.",
+          "map_label": "St. Peter's Basilica, Rome",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.9022,12.4539&zoom=7&size=280x180&markers=41.9022,12.4539,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=9.4539,38.9022,15.4539,44.9022&layer=mapnik&marker=41.9022,12.4539"
+        },
+        {
+          "fact": "The Vikings sacked the monastery of Lindisfarne off Northumbria's coast on 8 June 793 CE, and raids on Britain, Ireland and Francia intensified through the 9th century. In 845 CE a Viking fleet under Ragnar sailed up the Seine and plundered Paris, receiving 7,000 pounds of silver to withdraw.",
+          "map_label": "Paris, France",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=48.8566,2.3522&zoom=6&size=280x180&markers=48.8566,2.3522,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-3.6478,42.8566,8.3522,54.8566&layer=mapnik&marker=48.8566,2.3522"
+        },
+        {
+          "fact": "The Book of Kells, a lavishly illuminated Gospel manuscript, was likely created around 800 CE by monks of the Columban community, probably at Iona and later at Kells in Ireland. Its intricate Insular art shows how Irish monasteries preserved and beautified Christian texts during the Viking age.",
+          "map_label": "Kells, County Meath, Ireland",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=53.7261,-6.8786&zoom=7&size=280x180&markers=53.7261,-6.8786,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-9.878599999999999,50.7261,-3.8785999999999996,56.7261&layer=mapnik&marker=53.7261,-6.8786"
+        },
+        {
+          "fact": "Caliph al-Ma'mun (r. 813–833 CE) founded or greatly expanded the House of Wisdom in Baghdad, where scholars translated Greek, Persian and Indian works into Arabic. This translation movement preserved much of Aristotle, Galen and Euclid and fueled Islamic science.",
+          "map_label": "Baghdad, Iraq",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=33.3152,44.3661&zoom=7&size=280x180&markers=33.3152,44.3661,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=41.3661,30.315199999999997,47.3661,36.3152&layer=mapnik&marker=33.3152,44.3661"
+        },
+        {
+          "fact": "The Byzantine Empress Theodora ended the second period of Iconoclasm in 843 CE, restoring the veneration of icons in the Eastern church. The event is still celebrated by Orthodox Christians as the 'Triumph of Orthodoxy' on the first Sunday of Lent.",
+          "map_label": "Constantinople (modern Istanbul)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.0082,28.9784&zoom=7&size=280x180&markers=41.0082,28.9784,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=25.9784,38.0082,31.9784,44.0082&layer=mapnik&marker=41.0082,28.9784"
         }
       ]
     },
