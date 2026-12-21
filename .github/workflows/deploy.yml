@@ -4,6 +4,13 @@ on:
   push:
     branches: [main, dev]
 
+# main and dev deploys both push to the gh-pages branch; run them one at a
+# time, or the second push is rejected ("cannot lock ref"). This happens daily
+# because the updater pushes main and then dev seconds apart.
+concurrency:
+  group: gh-pages-deploy
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
