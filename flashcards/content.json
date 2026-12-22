@@ -124,6 +124,36 @@
           "map_label": "Judea / Israel",
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=31.8,35.2&zoom=6&size=280x180&markers=31.8,35.2,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=29.200000000000003,25.8,41.2,37.8&layer=mapnik&marker=31.8,35.2"
+        },
+        {
+          "fact": "Around 2334 BCE, Sargon of Akkad conquered the Sumerian city-states and created what is often considered the world's first empire, stretching from the Persian Gulf toward the Mediterranean. His daughter Enheduanna, a high priestess of the moon god Nanna, is the earliest known author in history identified by name.",
+          "map_label": "Akkad (near modern Baghdad, Iraq)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=33.1,44.1&zoom=6&size=280x180&markers=33.1,44.1,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=38.1,27.1,50.1,39.1&layer=mapnik&marker=33.1,44.1"
+        },
+        {
+          "fact": "Around 1274 BCE, Ramesses II of Egypt fought the Hittite king Muwatalli II at the Battle of Kadesh, one of the largest chariot battles ever recorded. About 16 years later, the two powers signed history's earliest surviving peace treaty, a copy of which hangs in the United Nations headquarters.",
+          "map_label": "Kadesh (near modern Homs, Syria)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=34.57,36.51&zoom=6&size=280x180&markers=34.57,36.51,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=30.509999999999998,28.57,42.51,40.57&layer=mapnik&marker=34.57,36.51"
+        },
+        {
+          "fact": "Around 1200–1150 BCE, the Late Bronze Age collapse destroyed or crippled the Hittite Empire, Ugarit, Mycenaean Greece and Egyptian dominance in the Levant. Egyptian inscriptions blame mysterious 'Sea Peoples,' though earthquakes, drought and systems collapse likely also played a part.",
+          "map_label": "Ugarit (modern Ras Shamra, Syria)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=35.6,35.78&zoom=5&size=280x180&markers=35.6,35.78,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=23.78,23.6,47.78,47.6&layer=mapnik&marker=35.6,35.78"
+        },
+        {
+          "fact": "Around 1050 BCE, the Phoenician cities of Tyre, Sidon and Byblos were developing a 22-letter consonantal alphabet. It spread across the Mediterranean and became the ancestor of the Greek, Latin, Hebrew and Arabic scripts.",
+          "map_label": "Byblos (modern Lebanon)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=34.12,35.65&zoom=6&size=280x180&markers=34.12,35.65,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=29.65,28.119999999999997,41.65,40.12&layer=mapnik&marker=34.12,35.65"
+        },
+        {
+          "fact": "In 1274 BCE... no: in 701 BCE, the Assyrian king Sennacherib besieged Jerusalem during the reign of Hezekiah of Judah after devastating the fortified city of Lachish. Assyrian records boast of trapping Hezekiah 'like a bird in a cage,' while the Bible says the siege ended after a miraculous plague struck the Assyrian army, and Jerusalem was never taken.",
+          "map_label": "Jerusalem",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=31.77,35.21&zoom=8&size=280x180&markers=31.77,35.21,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=33.71,30.27,36.71,33.269999999999996&layer=mapnik&marker=31.77,35.21"
         }
       ],
       "era": "Ancient World (Pre-CE – 500 CE)"
