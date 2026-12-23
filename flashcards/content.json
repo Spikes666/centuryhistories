@@ -2197,6 +2197,36 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=35.9,104.2&zoom=4&size=280x180&markers=35.9,104.2,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15.0,0.0,55.0,70.0&layer=mapnik&marker=35.0,20.0",
           "map_label": "The Mediterranean & Ancient World"
+        },
+        {
+          "fact": "Dante Alighieri completed the 'Divine Comedy' shortly before his death in Ravenna in 1321 CE. Written in Tuscan Italian rather than Latin, this epic journey through Hell, Purgatory, and Paradise helped establish the Italian literary language and fused classical and Christian traditions.",
+          "map_label": "Ravenna, Italy",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=44.4184,12.2035&zoom=6&size=280x180&markers=44.4184,12.2035,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=6.2035,38.4184,18.2035,50.4184&layer=mapnik&marker=44.4184,12.2035"
+        },
+        {
+          "fact": "The Battle of Kulikovo (1380 CE) saw Prince Dmitry of Moscow defeat a Golden Horde army led by Mamai near the Don River. Though the Horde's khan Tokhtamysh sacked Moscow two years later, the victory made Moscow the leading focus of Russian resistance to Mongol rule.",
+          "map_label": "Kulikovo Field, Tula Oblast, Russia",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=53.65,38.67&zoom=6&size=280x180&markers=53.65,38.67,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=32.67,47.65,44.67,59.65&layer=mapnik&marker=53.65,38.67"
+        },
+        {
+          "fact": "The Battle of Morgarten (1315 CE) saw Swiss Confederates from Schwyz, Uri, and Unterwalden ambush and rout a Habsburg army of Leopold I of Austria. Fought with halberds on a narrow shore path, it showed that disciplined infantry could beat mounted knights and became a founding episode of Swiss independence.",
+          "map_label": "Morgarten, Switzerland",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=47.1,8.6&zoom=7&size=280x180&markers=47.1,8.6,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=5.6,44.1,11.6,50.1&layer=mapnik&marker=47.1,8.6"
+        },
+        {
+          "fact": "The Order of the Knights Templar was violently suppressed by King Philip IV of France, who had hundreds of Templars arrested on Friday, 13 October 1307 CE. Pope Clement V dissolved the order in 1312, and Grand Master Jacques de Molay was burned at the stake in Paris in 1314 CE, as Philip seized the order's wealth to pay his debts.",
+          "map_label": "Paris, France",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=48.8566,2.3522&zoom=7&size=280x180&markers=48.8566,2.3522,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-0.6478000000000002,45.8566,5.3522,51.8566&layer=mapnik&marker=48.8566,2.3522"
+        },
+        {
+          "fact": "Ibn Battuta, a Moroccan scholar from Tangier, left on a pilgrimage to Mecca in 1325 CE and traveled for about 29 years. He journeyed through North Africa, the Middle East, India, China, and Mali, and his dictated 'Rihla' became one of the greatest travel accounts of the medieval world.",
+          "map_label": "Tangier, Morocco",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=35.7595,-5.834&zoom=5&size=280x180&markers=35.7595,-5.834,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-17.834,23.759500000000003,6.166,47.7595&layer=mapnik&marker=35.7595,-5.834"
         }
       ]
     },
