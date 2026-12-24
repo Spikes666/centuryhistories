@@ -1660,6 +1660,36 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.0,29.0&zoom=7&size=280x180&markers=41.0,29.0,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15.0,0.0,55.0,70.0&layer=mapnik&marker=35.0,20.0",
           "map_label": "The Mediterranean & Ancient World"
+        },
+        {
+          "fact": "Hugh Capet was elected King of the Franks in 987 CE, founding the Capetian dynasty. His descendants ruled France in direct and cadet lines for over 800 years, until the 19th century.",
+          "map_label": "Noyon, France",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=49.5818,3.0016&zoom=6&size=280x180&markers=49.5818,3.0016,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-2.9984,43.5818,9.0016,55.5818&layer=mapnik&marker=49.5818,3.0016"
+        },
+        {
+          "fact": "Edgar the Peaceful was crowned at Bath in 973 CE in a ceremony devised by Dunstan, Archbishop of Canterbury. It became the model for English coronations to the present day, and Edgar's reign saw the consolidation of a unified Kingdom of England under the House of Wessex.",
+          "map_label": "Bath, England",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=51.3811,-2.359&zoom=6&size=280x180&markers=51.3811,-2.359,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-8.359,45.3811,3.641,57.3811&layer=mapnik&marker=51.3811,-2.359"
+        },
+        {
+          "fact": "The Ottonian-era Gero Cross, carved around 965–970 CE for Archbishop Gero of Cologne, is the oldest surviving large-scale crucifix in the West. Its sculpted, suffering Christ marked a turn toward expressive monumental religious art in medieval Europe.",
+          "map_label": "Cologne, Germany",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=50.9413,6.9583&zoom=7&size=280x180&markers=50.9413,6.9583,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=3.9583000000000004,47.9413,9.958300000000001,53.9413&layer=mapnik&marker=50.9413,6.9583"
+        },
+        {
+          "fact": "The Khmer king Rajendravarman II moved the capital back to Angkor around 944 CE and ruled until about 968 CE. Under him and his successors the Khmer Empire expanded, and the temple of Banteay Srei was consecrated in 967 CE.",
+          "map_label": "Angkor, Cambodia",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=13.4125,103.867&zoom=6&size=280x180&markers=13.4125,103.867,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=97.867,7.4125,109.867,19.4125&layer=mapnik&marker=13.4125,103.867"
+        },
+        {
+          "fact": "The Ghana Empire in West Africa flourished around the 10th century CE, growing wealthy by taxing the trans-Saharan trade in gold and salt. Arab geographers such as Al-Hamdani described it as a land of gold.",
+          "map_label": "Koumbi Saleh (Ghana Empire), Mauritania",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=15.8,-7.97&zoom=5&size=280x180&markers=15.8,-7.97,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-19.97,3.8000000000000007,4.03,27.8&layer=mapnik&marker=15.8,-7.97"
         }
       ]
     },
