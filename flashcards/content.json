@@ -1818,6 +1818,36 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=24.7,46.7&zoom=5&size=280x180&markers=24.7,46.7,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15.0,0.0,55.0,70.0&layer=mapnik&marker=35.0,20.0",
           "map_label": "The Mediterranean & Ancient World"
+        },
+        {
+          "fact": "The Chola emperor Rajendra Chola I sent a naval expedition across the Bay of Bengal around 1025 CE, raiding the Srivijaya empire's ports in Southeast Asia. It was a rare long-range naval campaign by a South Asian power and showed how fiercely the Indian Ocean trade routes were contested.",
+          "map_label": "Thanjavur (Gangaikonda Cholapuram), Tamil Nadu, India",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=11.2086,79.4492&zoom=6&size=280x180&markers=11.2086,79.4492,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=73.4492,5.208600000000001,85.4492,17.2086&layer=mapnik&marker=11.2086,79.4492"
+        },
+        {
+          "fact": "Mahmud of Ghazni (r. 998–1030 CE) launched about seventeen raids into northern India from his base in Afghanistan, looting wealthy temples such as Somnath in 1025 CE. His campaigns funded a glittering court that patronized the poet Ferdowsi and the scholar al-Biruni, and they laid the groundwork for lasting Muslim rule in South Asia.",
+          "map_label": "Ghazni, Afghanistan",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=33.5453,68.4173&zoom=6&size=280x180&markers=33.5453,68.4173,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=62.4173,27.545299999999997,74.4173,39.5453&layer=mapnik&marker=33.5453,68.4173"
+        },
+        {
+          "fact": "The Battle of Clontarf, fought near Dublin on Good Friday in 1014 CE, saw the High King Brian Boru defeat a coalition of Leinster Irishmen and Dublin Norse Vikings. Brian was killed in his tent after the victory, and the battle became a foundational legend of Irish national memory, though it did not end Viking influence in Dublin.",
+          "map_label": "Clontarf, Dublin, Ireland",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=53.3631,-6.2058&zoom=8&size=280x180&markers=53.3631,-6.2058,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-7.7058,51.8631,-4.7058,54.8631&layer=mapnik&marker=53.3631,-6.2058"
+        },
+        {
+          "fact": "Murasaki Shikibu, a lady-in-waiting at the Heian court of Japan, wrote 'The Tale of Genji' around 1010 CE. It is often called the world's first novel, and it portrays the refined, intrigue-filled life of the aristocracy in Kyoto.",
+          "map_label": "Kyoto (Heian-kyo), Japan",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=35.0116,135.7681&zoom=7&size=280x180&markers=35.0116,135.7681,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=132.7681,32.0116,138.7681,38.0116&layer=mapnik&marker=35.0116,135.7681"
+        },
+        {
+          "fact": "The Cistercian movement began in 1098 CE when Robert of Molesme founded the abbey of Cîteaux in Burgundy to restore strict observance of the Rule of St Benedict. Within a century the order had hundreds of monasteries across Europe, and its farming and engineering methods transformed medieval agriculture.",
+          "map_label": "Cîteaux Abbey, Burgundy, France",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=47.1389,5.0925&zoom=7&size=280x180&markers=47.1389,5.0925,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=2.0925000000000002,44.1389,8.092500000000001,50.1389&layer=mapnik&marker=47.1389,5.0925"
         }
       ]
     },
