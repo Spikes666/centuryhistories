@@ -2844,6 +2844,36 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=35.9,104.2&zoom=4&size=280x180&markers=35.9,104.2,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-7.9,46.5,4.1,58.5&layer=mapnik&marker=52.5,-1.9",
           "map_label": "Industrial Revolution — England"
+        },
+        {
+          "fact": "The Lisbon earthquake of 1 November 1755 CE, followed by a tsunami and fires, killed tens of thousands on All Saints' Day. It shook European faith in a benevolent providence, provoking responses from Voltaire and Rousseau and, later, Kant's early work on the natural causes of earthquakes.",
+          "map_label": "Lisbon, Portugal",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=38.7223,-9.1393&zoom=6&size=280x180&markers=38.7223,-9.1393,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15.1393,32.7223,-3.1393000000000004,44.7223&layer=mapnik&marker=38.7223,-9.1393"
+        },
+        {
+          "fact": "The Treaty of Paris (1783 CE) ended the American Revolutionary War, with Britain recognizing the independence of the United States. Franklin, Adams, and Jay negotiated it, and it granted the new republic territory stretching west to the Mississippi River.",
+          "map_label": "Paris, France",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=48.8566,2.3522&zoom=7&size=280x180&markers=48.8566,2.3522,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-0.6478000000000002,45.8566,5.3522,51.8566&layer=mapnik&marker=48.8566,2.3522"
+        },
+        {
+          "fact": "Peter the Great (r. 1682–1725 CE) forcibly Westernized Russia, founding St. Petersburg in 1703 CE as a 'window on the West' and building a modern navy and army. He defeated Sweden in the Great Northern War, making Russia a major European power.",
+          "map_label": "Saint Petersburg, Russia",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=59.9343,30.3351&zoom=6&size=280x180&markers=59.9343,30.3351,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=24.3351,53.9343,36.3351,65.93430000000001&layer=mapnik&marker=59.9343,30.3351"
+        },
+        {
+          "fact": "The Act of Union of 1707 CE merged the Kingdoms of England and Scotland into the Kingdom of Great Britain, with a single parliament at Westminster. The union gave Scots access to English colonial trade and helped fuel the Scottish Enlightenment of Hume and Smith.",
+          "map_label": "Edinburgh and London, Great Britain",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=55.9533,-3.1883&zoom=5&size=280x180&markers=55.9533,-3.1883,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15.1883,43.9533,8.8117,67.9533&layer=mapnik&marker=55.9533,-3.1883"
+        },
+        {
+          "fact": "The Qing Empire under the Qianlong Emperor (r. 1735–1796 CE) reached its greatest territorial extent, conquering Xinjiang and extending control over Tibet and Mongolia. In 1793 CE he rebuffed Lord Macartney's British trade mission, declaring China had no need of foreign goods.",
+          "map_label": "Beijing, China",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=39.9042,116.4074&zoom=4&size=280x180&markers=39.9042,116.4074,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=94.4074,17.904200000000003,138.4074,61.9042&layer=mapnik&marker=39.9042,116.4074"
         }
       ]
     },
