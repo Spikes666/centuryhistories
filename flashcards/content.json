@@ -2415,6 +2415,36 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=38.9,-95.7&zoom=4&size=280x180&markers=38.9,-95.7,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15.0,0.0,55.0,70.0&layer=mapnik&marker=35.0,20.0",
           "map_label": "The Mediterranean & Ancient World"
+        },
+        {
+          "fact": "Admiral Zheng He led seven massive Ming Chinese treasure voyages (1405–1433 CE) across the Indian Ocean, reaching India, Arabia, and East Africa with fleets of up to roughly 300 ships and some 27,000 men. His largest vessels dwarfed Columbus's ships, yet the Ming court abandoned such expeditions after 1433 CE.",
+          "map_label": "Nanjing, China",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=32.06,118.78&zoom=5&size=280x180&markers=32.06,118.78,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=106.78,20.060000000000002,130.78,44.06&layer=mapnik&marker=32.06,118.78"
+        },
+        {
+          "fact": "The Inca ruler Pachacuti (reigned ~1438–1471 CE) transformed the small kingdom of Cusco into Tawantinsuyu, the largest empire in the pre-Columbian Americas. He is credited with building Machu Picchu and organizing a road network and administration that ran without writing or the wheel, using knotted-cord quipus to keep records.",
+          "map_label": "Cusco, Peru",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=-13.52,-71.97&zoom=6&size=280x180&markers=-13.52,-71.97,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-77.97,-19.52,-65.97,-7.52&layer=mapnik&marker=-13.52,-71.97"
+        },
+        {
+          "fact": "Filippo Brunelleschi completed the great dome of Florence Cathedral in 1436 CE, spanning about 42 meters without a wooden centering frame. Its construction revived Roman engineering and also helped launch linear perspective, which Brunelleschi demonstrated around 1415–1420 CE and which transformed Western painting.",
+          "map_label": "Florence, Italy",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=43.77,11.26&zoom=8&size=280x180&markers=43.77,11.26,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=9.76,42.27,12.76,45.27&layer=mapnik&marker=43.77,11.26"
+        },
+        {
+          "fact": "The Battle of Agincourt on October 25, 1415 CE saw Henry V of England defeat a much larger French army in the Hundred Years' War. English and Welsh longbowmen cut down French knights struggling through deep mud, which helped lead to the Treaty of Troyes in 1420 CE.",
+          "map_label": "Agincourt, northern France",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=50.46,2.14&zoom=7&size=280x180&markers=50.46,2.14,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-0.8599999999999999,47.46,5.140000000000001,53.46&layer=mapnik&marker=50.46,2.14"
+        },
+        {
+          "fact": "The Council of Constance (1414–1418 CE) ended the Western Schism, in which up to three rival popes had claimed authority over the Catholic Church. It deposed or accepted the resignation of the rivals and elected Martin V in 1417 CE, the only papal election held north of the Alps in the late medieval period.",
+          "map_label": "Constance (Konstanz), Germany",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=47.66,9.18&zoom=7&size=280x180&markers=47.66,9.18,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=6.18,44.66,12.18,50.66&layer=mapnik&marker=47.66,9.18"
         }
       ]
     },
