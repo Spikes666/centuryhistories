@@ -282,6 +282,36 @@
           "map_label": "Jerusalem",
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=31.2,29.9&zoom=7&size=280x180&markers=31.2,29.9,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=34.5,31.1,35.900000000000006,32.5&layer=mapnik&marker=31.8,35.2"
+        },
+        {
+          "fact": "The Roman general Gnaeus Julius Agricola governed Britain from about 77 to 84 CE and pushed Roman power into Scotland. His victory at Mons Graupius (~83–84 CE) is known mainly from the biography written by his son-in-law Tacitus.",
+          "map_label": "Caledonia (northern Scotland)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=57.3,-2.6&zoom=6&size=280x180&markers=57.3,-2.6,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-8.6,51.3,3.4,63.3&layer=mapnik&marker=57.3,-2.6"
+        },
+        {
+          "fact": "The Jewish fortress of Masada fell to Rome around 73–74 CE, after a siege led by Governor Flavius Silva. Josephus reports that its roughly 960 Sicarii defenders chose mass suicide rather than capture, though historians debate how closely this account matches events.",
+          "map_label": "Masada, Judaea (Israel)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=31.3158,35.3536&zoom=8&size=280x180&markers=31.3158,35.3536,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=33.8536,29.8158,36.8536,32.815799999999996&layer=mapnik&marker=31.3158,35.3536"
+        },
+        {
+          "fact": "In 9 CE, the Germanic chieftain Arminius ambushed and destroyed three Roman legions under Publius Quinctilius Varus in the Teutoburg Forest. The defeat halted Rome's expansion east of the Rhine, and Augustus is said to have cried out for his lost legions.",
+          "map_label": "Teutoburg Forest (Lower Saxony, Germany)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=52.4,8.1&zoom=6&size=280x180&markers=52.4,8.1,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=2.0999999999999996,46.4,14.1,58.4&layer=mapnik&marker=52.4,8.1"
+        },
+        {
+          "fact": "Emperor Claudius launched the Roman conquest of Britain in 43 CE, landing an army of about 40,000 men. Londinium was founded soon afterward, and Britain remained a Roman province for nearly four centuries.",
+          "map_label": "Londinium (modern London)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=51.5074,-0.1278&zoom=6&size=280x180&markers=51.5074,-0.1278,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-6.1278,45.5074,5.8722,57.5074&layer=mapnik&marker=51.5074,-0.1278"
+        },
+        {
+          "fact": "The Greek-language Periplus of the Erythraean Sea, written by an anonymous Egyptian-Greek merchant around the mid-1st century CE, describes sailing routes and trade goods from Red Sea ports to East Africa and India. It shows how monsoon winds fueled a thriving Roman trade with India in spices, pepper, and cloth.",
+          "map_label": "Berenice (Red Sea port, Egypt)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=23.9,35.47&zoom=4&size=280x180&markers=23.9,35.47,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=13.469999999999999,1.8999999999999986,57.47,45.9&layer=mapnik&marker=23.9,35.47"
         }
       ],
       "era": "Ancient World (Pre-CE – 500 CE)"
