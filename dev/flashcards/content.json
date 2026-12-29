@@ -154,6 +154,36 @@
           "map_label": "Jerusalem",
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=31.77,35.21&zoom=8&size=280x180&markers=31.77,35.21,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=33.71,30.27,36.71,33.269999999999996&layer=mapnik&marker=31.77,35.21"
+        },
+        {
+          "fact": "Around 1340 BCE, Pharaoh Akhenaten of Egypt abandoned the traditional pantheon and promoted worship of the sun disk, the Aten, building a new capital at Akhetaten (modern Amarna). After his death around 1336 BCE, his successors erased his monotheistic-leaning reforms and restored the old gods.",
+          "map_label": "Amarna (Akhetaten), Egypt",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=27.645,30.905&zoom=7&size=280x180&markers=27.645,30.905,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=27.905,24.645,33.905,30.645&layer=mapnik&marker=27.645,30.905"
+        },
+        {
+          "fact": "The Code of Ur-Nammu, issued by the king of Ur around 2100 BCE, is the oldest known surviving law code, predating Hammurabi's by about three centuries. Instead of 'an eye for an eye,' it generally prescribed monetary fines for injuries.",
+          "map_label": "Ur (modern Tell el-Muqayyar, Iraq)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=30.963,46.103&zoom=7&size=280x180&markers=30.963,46.103,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=43.103,27.963,49.103,33.963&layer=mapnik&marker=30.963,46.103"
+        },
+        {
+          "fact": "Around 1177 BCE... in the 8th century BCE, the Kingdom of Israel in the north fell when Assyria under Shalmaneser V and Sargon II captured Samaria in about 722 BCE. Tens of thousands of Israelites were deported, giving rise to the later legend of the 'Ten Lost Tribes.'",
+          "map_label": "Samaria (Sebastia, West Bank)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=32.275,35.2&zoom=7&size=280x180&markers=32.275,35.2,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=32.2,29.275,38.2,35.275&layer=mapnik&marker=32.275,35.2"
+        },
+        {
+          "fact": "In 612 BCE, a coalition of Babylonians and Medes sacked Nineveh, the Assyrian capital, bringing the mighty Assyrian Empire to a dramatic end within a few years. Nineveh had housed the great library of Ashurbanipal, whose tens of thousands of clay tablets preserved the Epic of Gilgamesh.",
+          "map_label": "Nineveh (near modern Mosul, Iraq)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=36.359,43.153&zoom=7&size=280x180&markers=36.359,43.153,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=40.153,33.359,46.153,39.359&layer=mapnik&marker=36.359,43.153"
+        },
+        {
+          "fact": "Around 1000 BCE, King David is traditionally said to have captured Jerusalem from the Jebusites and made it the capital of a united Israelite kingdom. The 9th-century BCE Tel Dan Stele, which mentions the 'House of David,' is the earliest non-biblical inscription generally accepted as referring to David's dynasty.",
+          "map_label": "Jerusalem",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=31.7683,35.2137&zoom=8&size=280x180&markers=31.7683,35.2137,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=33.7137,30.2683,36.7137,33.268299999999996&layer=mapnik&marker=31.7683,35.2137"
         }
       ],
       "era": "Ancient World (Pre-CE – 500 CE)"
