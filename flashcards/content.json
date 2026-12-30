@@ -342,6 +342,36 @@
           "map_label": "Berenice (Red Sea port, Egypt)",
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=23.9,35.47&zoom=4&size=280x180&markers=23.9,35.47,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=13.469999999999999,1.8999999999999986,57.47,45.9&layer=mapnik&marker=23.9,35.47"
+        },
+        {
+          "fact": "In 60 or 61 CE, Boudica, queen of the Iceni, led a major revolt against Roman rule in Britain after Roman officials seized her late husband Prasutagus's kingdom and mistreated her family. Her forces burned Camulodunum, Londinium, and Verulamium before Governor Suetonius Paulinus crushed them.",
+          "map_label": "Colchester (Roman Camulodunum), England",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=51.889,0.9&zoom=6&size=280x180&markers=51.889,0.9,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-5.1,45.889,6.9,57.889&layer=mapnik&marker=51.889,0.9"
+        },
+        {
+          "fact": "The Han Chinese general Ban Chao led campaigns in the Tarim Basin from about 73 CE, bringing the oasis kingdoms of Central Asia back under Han influence. In 97 CE he sent his envoy Gan Ying west toward Rome (Daqin), who reached the Persian Gulf and turned back.",
+          "map_label": "Tarim Basin (modern Xinjiang, China)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=39.5,78.0&zoom=4&size=280x180&markers=39.5,78.0,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=56.0,17.5,100.0,61.5&layer=mapnik&marker=39.5,78.0"
+        },
+        {
+          "fact": "The Council of Jerusalem, held around 48–50 CE and described in Acts 15 and Galatians 2, debated whether Gentile converts to the Jesus movement had to be circumcised and follow Jewish law. Paul and Barnabas argued against the requirement, a decision that opened the movement to non-Jews.",
+          "map_label": "Jerusalem",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=31.7683,35.2137&zoom=7&size=280x180&markers=31.7683,35.2137,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=32.2137,28.7683,38.2137,34.768299999999996&layer=mapnik&marker=31.7683,35.2137"
+        },
+        {
+          "fact": "The Roman emperor Caligula (ruled 37–41 CE) was assassinated by officers of his own Praetorian Guard in January 41 CE. The Guard then found Caligula's uncle Claudius hiding in the palace and proclaimed him emperor, showing the army's power to make emperors.",
+          "map_label": "Rome (Palatine Hill)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.8892,12.4875&zoom=7&size=280x180&markers=41.8892,12.4875,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=9.4875,38.8892,15.4875,44.8892&layer=mapnik&marker=41.8892,12.4875"
+        },
+        {
+          "fact": "Pliny the Elder, author of the 37-book Natural History completed around 77 CE, died in 79 CE during the eruption of Vesuvius. As commander of the fleet at Misenum, he sailed toward the disaster to rescue people and perished on the shore at Stabiae.",
+          "map_label": "Stabiae (modern Castellammare di Stabia), Italy",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=40.703,14.484&zoom=8&size=280x180&markers=40.703,14.484,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=12.984,39.203,15.984,42.203&layer=mapnik&marker=40.703,14.484"
         }
       ],
       "era": "Ancient World (Pre-CE – 500 CE)"
