@@ -2066,6 +2066,36 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.9,12.5&zoom=5&size=280x180&markers=41.9,12.5,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=9.5,38.9,15.5,44.9&layer=mapnik&marker=41.9,12.5",
           "map_label": "Rome, Italy"
+        },
+        {
+          "fact": "The Cistercian order, energized by Bernard of Clairvaux (who founded Clairvaux Abbey in 1115 CE), spread across Europe in the 12th century to hundreds of monasteries. Their austere, labor-focused communities pioneered large-scale agriculture, water-power engineering and sheep farming, reshaping the medieval European landscape and economy.",
+          "map_label": "Clairvaux Abbey, Champagne, France",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=48.1475,4.7881&zoom=6&size=280x180&markers=48.1475,4.7881,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-1.2119,42.1475,10.7881,54.1475&layer=mapnik&marker=48.1475,4.7881"
+        },
+        {
+          "fact": "Angkor Wat was built in the early 12th century CE (c. 1113–1150) under the Khmer king Suryavarman II as a temple to Vishnu. It is the largest religious monument in the world, and it later became a Buddhist site.",
+          "map_label": "Angkor Wat, Cambodia",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=13.4125,103.867&zoom=7&size=280x180&markers=13.4125,103.867,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=100.867,10.4125,106.867,16.4125&layer=mapnik&marker=13.4125,103.867"
+        },
+        {
+          "fact": "The Anglo-Norman invasion of Ireland began in 1169 CE, when Diarmait Mac Murchada, the exiled king of Leinster, invited Norman knights to help him regain his throne. In 1171 CE Henry II landed in person, starting centuries of English involvement in Ireland.",
+          "map_label": "Wexford, Ireland",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=52.3369,-6.4633&zoom=6&size=280x180&markers=52.3369,-6.4633,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-12.4633,46.3369,-0.46330000000000027,58.3369&layer=mapnik&marker=52.3369,-6.4633"
+        },
+        {
+          "fact": "The Treaty of Venice (1177 CE) ended the conflict between Pope Alexander III and Emperor Frederick Barbarossa after the Lombard League defeated imperial forces at Legnano in 1176 CE. The Italian communes' victory showed that city-states could stand against an emperor.",
+          "map_label": "Venice, Italy",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=45.4408,12.3155&zoom=7&size=280x180&markers=45.4408,12.3155,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=9.3155,42.4408,15.3155,48.4408&layer=mapnik&marker=45.4408,12.3155"
+        },
+        {
+          "fact": "The First Lateran Council of 1123 CE and the Concordat of Worms of 1122 CE ended the Investiture Controversy, the long dispute between popes and emperors over who could appoint bishops. The compromise separated a bishop's spiritual authority from his role as a feudal lord and set a precedent for the distinction between church and state.",
+          "map_label": "Worms, Germany",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=49.6356,8.3597&zoom=7&size=280x180&markers=49.6356,8.3597,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=5.3597,46.6356,11.3597,52.6356&layer=mapnik&marker=49.6356,8.3597"
         }
       ]
     },
