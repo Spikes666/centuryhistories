@@ -683,6 +683,36 @@
           "fact": "Christian communities developed increasingly sophisticated organizational structures during the 3rd century persecutions, with bishops, deacons, and formal hierarchies emerging to maintain unity and distribute aid during times of crisis.",
           "map_label": "The Mediterranean & Ancient World",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15,25,55,55&layer=mapnik"
+        },
+        {
+          "fact": "The Dura-Europos house church in eastern Syria (adapted ~230s CE) is the oldest known purpose-modified Christian worship building, with a baptistery decorated with frescoes. The city fell to the Sassanid Persians around 256–257 CE, and the sand-filled siege ramparts preserved the church, a synagogue, and a Mithraeum.",
+          "map_label": "Dura-Europos, Syria",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=34.7461,40.7292&zoom=7&size=280x180&markers=34.7461,40.7292,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=37.7292,31.7461,43.7292,37.7461&layer=mapnik&marker=34.7461,40.7292"
+        },
+        {
+          "fact": "The Battle of Edessa (260 CE) ended with the Sassanid king Shapur I capturing the Roman emperor Valerian, the only Roman emperor ever taken prisoner by a foreign enemy. Shapur commemorated the triumph in rock reliefs at Naqsh-e Rustam, showing Valerian and Philip the Arab before him.",
+          "map_label": "Edessa (modern Şanlıurfa, Turkey)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=37.1591,38.7969&zoom=6&size=280x180&markers=37.1591,38.7969,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=32.7969,31.159100000000002,44.7969,43.1591&layer=mapnik&marker=37.1591,38.7969"
+        },
+        {
+          "fact": "The Constitutio Antoniniana aside, Cassius Dio (~155–235 CE), a Roman senator from Nicaea, completed his 80-book Roman History in Greek around the 220s–230s CE. It is a key source for the Severan era, including his eyewitness accounts of Commodus's reign.",
+          "map_label": "Nicaea (modern İznik, Turkey)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=40.4286,29.7206&zoom=6&size=280x180&markers=40.4286,29.7206,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=23.7206,34.4286,35.720600000000005,46.4286&layer=mapnik&marker=40.4286,29.7206"
+        },
+        {
+          "fact": "Emperor Gallienus (253–268 CE) issued edicts around 260 CE ending Valerian's persecution of Christians and returning confiscated church property, in effect giving Christianity a legal standing. The following four decades of relative peace let the church expand and build larger places of worship before the Great Persecution.",
+          "map_label": "Rome, Italy",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=41.9028,12.4964&zoom=5&size=280x180&markers=41.9028,12.4964,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=0.4963999999999995,29.9028,24.4964,53.9028&layer=mapnik&marker=41.9028,12.4964"
+        },
+        {
+          "fact": "The Goths sacked the great Temple of Artemis at Ephesus in about 262–268 CE, after crossing the Black Sea and raiding the Aegean coast. The attack on one of the Seven Wonders of the Ancient World showed how far barbarian raiders could penetrate Roman provinces during the Crisis.",
+          "map_label": "Ephesus (near modern Selçuk, Turkey)",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=37.9498,27.3639&zoom=7&size=280x180&markers=37.9498,27.3639,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=24.3639,34.9498,30.3639,40.9498&layer=mapnik&marker=37.9498,27.3639"
         }
       ],
       "era": "Ancient World (Pre-CE – 500 CE)"
