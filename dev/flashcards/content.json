@@ -3518,6 +3518,36 @@
           "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=20.0,0.0&zoom=2&size=280x180&markers=20.0,0.0,red-pushpin",
           "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=-15.0,0.0,55.0,70.0&layer=mapnik&marker=35.0,20.0",
           "map_label": "The Mediterranean & Ancient World"
+        },
+        {
+          "fact": "The Berlin Airlift (June 1948–September 1949 CE) saw American and British aircraft supply West Berlin with food and coal after Stalin blockaded road and rail access. Allied planes flew more than 270,000 flights, and the Soviets lifted the blockade without firing a shot, a first great Cold War victory for the West.",
+          "map_label": "Berlin, Germany",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=52.52,13.405&zoom=7&size=280x180&markers=52.52,13.405,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=10.405,49.52,16.405,55.52&layer=mapnik&marker=52.52,13.405"
+        },
+        {
+          "fact": "The Chinese Communist Revolution culminated on October 1, 1949 CE, when Mao Zedong proclaimed the People's Republic of China in Beijing's Tiananmen Square. The Nationalists under Chiang Kai-shek retreated to Taiwan, and the world's most populous country came under communist rule.",
+          "map_label": "Beijing, China",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=39.9042,116.4074&zoom=6&size=280x180&markers=39.9042,116.4074,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=110.4074,33.9042,122.4074,45.9042&layer=mapnik&marker=39.9042,116.4074"
+        },
+        {
+          "fact": "The Suez Crisis (1956 CE) began when Egypt's Gamal Abdel Nasser nationalized the Suez Canal, prompting Britain, France, and Israel to invade. Pressure from both the United States and the Soviet Union forced a humiliating withdrawal, exposing the end of Britain and France as independent great powers.",
+          "map_label": "Suez Canal, Egypt",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=30.5852,32.2654&zoom=6&size=280x180&markers=30.5852,32.2654,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=26.2654,24.5852,38.2654,36.5852&layer=mapnik&marker=30.5852,32.2654"
+        },
+        {
+          "fact": "The Great Leap Forward (1958–1962 CE) was Mao Zedong's campaign to industrialize China through rural communes and backyard steel furnaces. It triggered the worst famine in recorded history, killing an estimated 30 to 45 million people.",
+          "map_label": "Henan Province, China",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=33.88,113.61&zoom=5&size=280x180&markers=33.88,113.61,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=101.61,21.880000000000003,125.61,45.88&layer=mapnik&marker=33.88,113.61"
+        },
+        {
+          "fact": "The Iranian Revolution (1979 CE) overthrew Shah Mohammad Reza Pahlavi, and the exiled Ayatollah Ruhollah Khomeini returned to establish an Islamic Republic. It was a shock to Western assumptions that modernization meant secularization, and it reshaped the politics of the Middle East.",
+          "map_label": "Tehran, Iran",
+          "map_url": "https://staticmap.openstreetmap.de/staticmap.php?center=35.6892,51.389&zoom=6&size=280x180&markers=35.6892,51.389,red-pushpin",
+          "map_iframe": "https://www.openstreetmap.org/export/embed.html?bbox=45.389,29.6892,57.389,41.6892&layer=mapnik&marker=35.6892,51.389"
         }
       ]
     },
